@@ -1,0 +1,1674 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Ivan Van Sertima: Redefining Pre-Columbian History and African Legacy — V2G Multimedia x GVI x The Invenity Cosmic" />
+  <title>Ivan Van Sertima — Redefining Pre-Columbian History & African Legacy | V2G x GVI</title>
+
+  <style>
+    :root{
+      --bg:#070712;
+      --bg2:#0b0b22;
+      --card:#0e0f2b;
+      --text:#f3f2ff;
+      --muted:#c6c2ffcc;
+      --muted2:#a9a5ff99;
+      --purple:#3A0071;
+      --gold:#E5C100;
+      --indigo:#0D0D21;
+      --line:rgba(229,193,0,.18);
+      --glass:rgba(255,255,255,.06);
+      --shadow: 0 18px 45px rgba(0,0,0,.45);
+      --radius: 22px;
+      --radius2: 28px;
+      --max: 1120px;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      --sans: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Apple Color Emoji","Segoe UI Emoji";
+    }
+
+    *{ box-sizing:border-box; }
+    html,body{ height:100%; }
+    body{
+      margin:0;
+      font-family: var(--sans);
+      color: var(--text);
+      background:
+        radial-gradient(1200px 700px at 20% -10%, rgba(58,0,113,.55), transparent 60%),
+        radial-gradient(900px 600px at 90% 10%, rgba(229,193,0,.18), transparent 55%),
+        radial-gradient(800px 520px at 55% 90%, rgba(120,70,255,.25), transparent 60%),
+        linear-gradient(180deg, var(--bg), var(--bg2));
+      overflow-x:hidden;
+      padding-bottom: 120px; /* Space for fixed footer */
+    }
+
+    /* Scroll Lock for Landing Page */
+    body.noscroll { overflow: hidden; }
+
+    a{ color:inherit; text-decoration:none; }
+    a:hover{ text-decoration:underline; text-underline-offset:3px; }
+
+    .wrap{ width:min(var(--max), calc(100% - 40px)); margin:0 auto; }
+    
+    /* LANDING PAGE STYLES */
+    #landing {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      background: radial-gradient(circle at 50% 50%, #1a0033 0%, #000 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 20px;
+      transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.8s step-end;
+    }
+    #landing.hidden {
+      opacity: 0;
+      pointer-events: none;
+      visibility: hidden;
+    }
+    
+    .landing-brand {
+      font-size: 12px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 24px;
+      opacity: 0.8;
+      font-family: var(--mono);
+    }
+    
+    .landing-title {
+      font-size: clamp(32px, 5vw, 70px);
+      font-weight: 900;
+      line-height: 1.1;
+      margin: 0 0 24px 0;
+      background: linear-gradient(135deg, #fff 0%, #ccc 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      max-width: 900px;
+      letter-spacing: -1px;
+    }
+    
+    .landing-subtitle {
+      font-size: clamp(15px, 2vw, 18px);
+      color: var(--muted);
+      max-width: 600px;
+      line-height: 1.6;
+      margin-bottom: 40px;
+    }
+
+    .enter-btn {
+      padding: 16px 40px;
+      font-size: 14px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      background: transparent;
+      color: var(--gold);
+      border: 1px solid var(--gold);
+      border-radius: 50px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      position: relative;
+      overflow: hidden;
+      font-weight: bold;
+    }
+    
+    .enter-btn:hover {
+      background: var(--gold);
+      color: #000;
+      box-shadow: 0 0 30px rgba(229,193,0,0.4);
+      transform: translateY(-2px);
+    }
+
+    .topbar{
+      position:sticky;
+      top:0;
+      z-index:60;
+      backdrop-filter: blur(14px);
+      background: linear-gradient(180deg, rgba(7,7,18,.82), rgba(7,7,18,.55));
+      border-bottom: 1px solid rgba(229,193,0,.12);
+    }
+    .topbar-inner{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      padding:14px 0;
+      gap:16px;
+    }
+    .brand{
+      display:flex; align-items:center; gap:12px;
+      min-width: 250px;
+    }
+    .mark{
+      width:42px;height:42px;border-radius:14px;
+      background:
+        radial-gradient(18px 18px at 30% 30%, rgba(229,193,0,.85), transparent 60%),
+        radial-gradient(24px 24px at 70% 70%, rgba(168,120,255,.8), transparent 65%),
+        linear-gradient(135deg, rgba(58,0,113,.9), rgba(13,13,33,.9));
+      border:1px solid rgba(229,193,0,.18);
+      box-shadow: 0 10px 26px rgba(0,0,0,.45);
+      position:relative;
+    }
+    .mark::after{
+      content:"";
+      position:absolute; inset:10px;
+      border-radius: 12px;
+      border:1px dashed rgba(229,193,0,.28);
+      opacity:.75;
+    }
+    .brand h1{
+      font-size:14px; margin:0; line-height:1.2;
+      letter-spacing:.45px;
+    }
+    .brand p{
+      font-size:12px; margin:2px 0 0; color: var(--muted2);
+    }
+
+    nav{
+      display:flex; align-items:center; gap:16px; flex-wrap:wrap;
+      justify-content:flex-end;
+    }
+    .chip{
+      font-size:12px;
+      padding:9px 12px;
+      border-radius: 999px;
+      border:1px solid rgba(229,193,0,.16);
+      background: rgba(255,255,255,.04);
+      color: var(--text);
+      transition: transform .15s ease, background .15s ease, border-color .15s ease;
+      white-space:nowrap;
+    }
+    .chip:hover{
+      transform: translateY(-1px);
+      background: rgba(229,193,0,.08);
+      border-color: rgba(229,193,0,.3);
+      text-decoration:none;
+    }
+    .chip.primary{
+      background: linear-gradient(135deg, rgba(58,0,113,.85), rgba(229,193,0,.18));
+      border-color: rgba(229,193,0,.32);
+    }
+
+    /* LANGUAGE MENU */
+    .lang-menu{ position: relative; }
+    .lang-btn{
+      display:flex; align-items:center; gap:6px;
+      font-size:12px; padding:9px 12px;
+      border-radius: 999px;
+      border:1px solid rgba(229,193,0,.16);
+      background: rgba(255,255,255,.04);
+      color: var(--text);
+      cursor: pointer;
+      transition: background .15s ease;
+    }
+    .lang-btn:hover{ background: rgba(229,193,0,.08); }
+    
+    .lang-dropdown{
+      position: absolute; top: calc(100% + 8px); right: 0;
+      background: #0e0f2b;
+      border: 1px solid rgba(229,193,0,.16);
+      border-radius: 14px;
+      padding: 6px;
+      display: none; /* Hidden by default */
+      flex-direction: column;
+      gap: 2px;
+      min-width: 140px;
+      box-shadow: 0 10px 30px rgba(0,0,0,.5);
+      z-index: 100;
+    }
+    
+    /* Toggle Class for JS */
+    .lang-dropdown.show { display: flex; }
+
+    .lang-opt{
+      display: block; padding: 8px 12px;
+      border-radius: 8px;
+      color: var(--muted);
+      font-size: 12px;
+      text-decoration: none;
+      text-align: left;
+      cursor: pointer;
+    }
+    .lang-opt:hover{
+      background: rgba(255,255,255,.08);
+      color: #fff;
+      text-decoration: none;
+    }
+
+    /* RTL Support for Arabic */
+    body.rtl { direction: rtl; text-align: right; }
+    body.rtl .lang-dropdown { right: auto; left: 0; text-align: right; }
+    body.rtl .timeline-vis { direction: ltr; } /* Keep timeline LTR for visual logic */
+    
+    /* HERO */
+    header.hero{
+      padding: 44px 0 18px;
+    }
+    .hero-grid{
+      display:grid;
+      grid-template-columns: 1.15fr .85fr;
+      gap: 22px;
+      align-items:stretch;
+    }
+    .hero-card{
+      border-radius: var(--radius2);
+      background: linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.03));
+      border:1px solid rgba(229,193,0,.14);
+      box-shadow: var(--shadow);
+      padding: 26px;
+      position:relative;
+      overflow:hidden;
+    }
+    .hero-card::before{
+      content:"";
+      position:absolute; inset:-2px;
+      background:
+        radial-gradient(700px 260px at 25% 10%, rgba(58,0,113,.55), transparent 60%),
+        radial-gradient(520px 240px at 85% 20%, rgba(229,193,0,.22), transparent 55%),
+        radial-gradient(520px 240px at 70% 90%, rgba(126,76,255,.18), transparent 60%);
+      opacity:.85;
+      pointer-events:none;
+    }
+    .hero-inner{ position:relative; z-index:2; }
+    .kicker{
+      display:inline-flex;
+      gap:10px;
+      align-items:center;
+      font-size:12px;
+      color: var(--muted);
+      background: rgba(0,0,0,.25);
+      border:1px solid rgba(229,193,0,.14);
+      padding:8px 12px;
+      border-radius:999px;
+    }
+    .dot{
+      width:8px;height:8px;border-radius:999px;background: var(--gold);
+      box-shadow: 0 0 0 4px rgba(229,193,0,.16);
+    }
+    .hero h2{
+      margin:14px 0 10px;
+      font-size: 34px;
+      line-height:1.12;
+      letter-spacing:.2px;
+    }
+    .hero p{
+      margin:0 0 16px;
+      color: var(--muted);
+      line-height:1.6;
+      font-size:15px;
+      max-width: 62ch;
+    }
+    .cta-row{
+      display:flex; gap:12px; flex-wrap:wrap;
+      margin-top: 14px;
+      align-items:center;
+    }
+    .btn{
+      display:inline-flex; align-items:center; justify-content:center;
+      gap:10px;
+      padding: 11px 14px;
+      border-radius: 14px;
+      border:1px solid rgba(229,193,0,.2);
+      background: rgba(255,255,255,.06);
+      color: var(--text);
+      font-size:13px;
+      cursor:pointer;
+      transition: transform .15s ease, background .15s ease, border-color .15s ease;
+      user-select:none;
+    }
+    .btn:hover{
+      transform: translateY(-1px);
+      background: rgba(229,193,0,.08);
+      border-color: rgba(229,193,0,.34);
+      text-decoration:none;
+    }
+    .btn.primary{
+      background: linear-gradient(135deg, rgba(58,0,113,.95), rgba(229,193,0,.20));
+      border-color: rgba(229,193,0,.34);
+    }
+    .btn.ghost{
+      background: transparent;
+      border-color: rgba(229,193,0,.16);
+    }
+
+    /* HERO SIDE PANEL (Melanin rich art) */
+    .portrait{
+      border-radius: var(--radius2);
+      background: linear-gradient(180deg, rgba(255,255,255,.05), rgba(255,255,255,.02));
+      border:1px solid rgba(229,193,0,.14);
+      box-shadow: var(--shadow);
+      overflow:hidden;
+      position:relative;
+      min-height: 320px;
+    }
+    .portrait .overlay{
+      position:absolute; inset:0;
+      background:
+        radial-gradient(380px 250px at 30% 20%, rgba(229,193,0,.20), transparent 60%),
+        radial-gradient(340px 240px at 65% 55%, rgba(58,0,113,.55), transparent 65%),
+        radial-gradient(300px 220px at 70% 80%, rgba(120,70,255,.22), transparent 62%);
+      opacity:.9;
+      pointer-events:none;
+    }
+    .portrait .caption{
+      position:absolute; left:16px; right:16px; bottom:16px;
+      padding: 14px;
+      border-radius: 18px;
+      border: 1px solid rgba(229,193,0,.14);
+      background: rgba(0,0,0,.35);
+      backdrop-filter: blur(10px);
+    }
+    .caption strong{ display:block; font-size:13px; }
+    .caption span{ display:block; font-size:12px; color: var(--muted2); margin-top:4px; line-height:1.35; }
+
+    /* Simple SVG “melanin rich” silhouettes */
+    .svg-wrap{
+      position:absolute; inset:0;
+      display:grid; place-items:center;
+      opacity:.95;
+      transform: translateY(-8px);
+    }
+    .svg-wrap svg{ width: 92%; max-width: 420px; height:auto; }
+    .skin1{ fill:#3b2416; }
+    .skin2{ fill:#5b341f; }
+    .skin3{ fill:#7a4528; }
+    .shine{ fill: rgba(229,193,0,.14); }
+
+    /* SECTIONS */
+    section{ padding: 34px 0; }
+    .section-title{
+      display:flex; align-items:flex-end; justify-content:space-between;
+      gap: 18px;
+      margin-bottom: 16px;
+    }
+    .section-title h3{
+      margin:0;
+      font-size:20px;
+      letter-spacing:.2px;
+    }
+    .section-title p{
+      margin:0;
+      color: var(--muted2);
+      font-size:13px;
+      max-width: 62ch;
+      line-height:1.45;
+    }
+
+    .grid{
+      display:grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 14px;
+    }
+    .card{
+      grid-column: span 6;
+      border-radius: var(--radius);
+      background: rgba(255,255,255,.05);
+      border: 1px solid rgba(229,193,0,.12);
+      padding: 18px;
+      box-shadow: 0 10px 26px rgba(0,0,0,.28);
+    }
+    .card h4{
+      margin:0 0 10px;
+      font-size:15px;
+      letter-spacing:.25px;
+    }
+    .card p{
+      margin:0;
+      color: var(--muted);
+      font-size:13px;
+      line-height:1.6;
+    }
+    .card.small{ grid-column: span 4; }
+    .card.full{ grid-column: span 12; }
+
+    .badge-row{
+      display:flex; flex-wrap:wrap; gap:8px; margin-top: 12px;
+    }
+    .badge{
+      font-size:11px;
+      padding:6px 10px;
+      border-radius: 999px;
+      border:1px solid rgba(229,193,0,.14);
+      background: rgba(0,0,0,.2);
+      color: var(--muted);
+      white-space:nowrap;
+    }
+
+    /* SLIDES */
+    .slider{
+      border-radius: var(--radius2);
+      border:1px solid rgba(229,193,0,.14);
+      background: rgba(255,255,255,.04);
+      overflow:hidden;
+      box-shadow: var(--shadow);
+    }
+    .slides{
+      display:flex;
+      transition: transform .35s ease;
+      will-change: transform;
+    }
+    .slide{
+      min-width: 100%;
+      padding: 22px;
+      background:
+        radial-gradient(680px 240px at 20% 10%, rgba(58,0,113,.45), transparent 60%),
+        radial-gradient(520px 240px at 85% 20%, rgba(229,193,0,.18), transparent 55%),
+        linear-gradient(180deg, rgba(255,255,255,.05), rgba(0,0,0,.16));
+      border-right: 1px solid rgba(229,193,0,.10);
+    }
+    .slide h4{ margin: 0 0 10px; font-size: 16px; }
+    .slide p{ margin:0; color: var(--muted); line-height:1.6; font-size: 13px; max-width: 80ch;}
+    .slide .bullets{ margin-top: 12px; display:grid; gap:10px; }
+    .bullet{
+      border-radius: 16px;
+      border: 1px solid rgba(229,193,0,.12);
+      background: rgba(0,0,0,.2);
+      padding: 12px;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.5;
+    }
+    .slider-controls{
+      display:flex; align-items:center; justify-content:space-between;
+      padding: 12px 14px;
+      border-top: 1px solid rgba(229,193,0,.12);
+      background: rgba(0,0,0,.25);
+      gap: 10px;
+      flex-wrap:wrap;
+    }
+    .dots{
+      display:flex; gap:8px; align-items:center;
+    }
+    .dotbtn{
+      width:10px;height:10px;border-radius:999px;
+      border: 1px solid rgba(229,193,0,.22);
+      background: rgba(255,255,255,.08);
+      cursor:pointer;
+    }
+    .dotbtn[aria-current="true"]{
+      background: rgba(229,193,0,.65);
+      border-color: rgba(229,193,0,.45);
+      box-shadow: 0 0 0 4px rgba(229,193,0,.14);
+    }
+
+    /* FOOTER - FIXED */
+    .fixed-footer{
+      position: fixed;
+      left: 0; bottom: 0; width: 100%;
+      background: rgba(7, 7, 18, 0.96);
+      backdrop-filter: blur(14px);
+      border-top: 1px solid rgba(229, 193, 0, 0.2);
+      z-index: 100;
+      padding: 14px 0;
+      box-shadow: 0 -10px 30px rgba(0,0,0,0.6);
+    }
+    .footer-inner{
+      display: flex; align-items: center; justify-content: space-between; gap: 24px;
+      flex-wrap: wrap;
+    }
+    .legal-text{
+      flex: 1;
+      font-size: 11px;
+      color: var(--muted2);
+      line-height: 1.45;
+    }
+    .legal-text strong{ color: var(--gold); }
+    .legal-text p{ margin: 2px 0; }
+
+    /* RESPONSIVE */
+    @media (max-width: 980px){
+      .hero-grid{ grid-template-columns: 1fr; }
+      .portrait{ min-height: 320px; }
+      .card{ grid-column: span 12; }
+      .card.small{ grid-column: span 12; }
+      /* Footer stack on mobile */
+      .footer-inner{ flex-direction: column; align-items: flex-start; gap: 12px; }
+      .chip.primary[href="#top"]{ align-self: flex-start; }
+      
+      nav{ justify-content:flex-start; }
+      .brand{ min-width: auto; }
+    }
+
+    /* MAP & TIMELINE STYLES */
+    .map-container{
+      position:relative;
+      width:100%;
+      background: radial-gradient(circle at 50% 50%, #1a1a3a 0%, #070712 100%);
+      border-radius: var(--radius);
+      border: 1px solid rgba(229,193,0,.14);
+      overflow:hidden;
+      margin-bottom: 20px;
+    }
+    .map-svg{
+      width:100%;
+      height:auto;
+      display:block;
+      max-height: 400px;
+    }
+    
+    /* Interactive Layer Classes */
+    .map-layer {
+      opacity: 0;
+      transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+      pointer-events: none;
+    }
+    .map-layer.active {
+      opacity: 1;
+      pointer-events: all;
+    }
+
+    .timeline-vis{
+      position:relative;
+      padding: 30px 20px 20px;
+      background: rgba(255,255,255,.03);
+      border-radius: 16px;
+      border: 1px solid rgba(229,193,0,.1);
+      margin-top: 20px;
+    }
+    .t-bar{
+      height: 2px;
+      width: 100%;
+      background: rgba(255,255,255,.15);
+      position: relative;
+    }
+    
+    /* Interactive Timeline Points */
+    .t-point{
+      position: absolute;
+      top: 50%;
+      transform: translate(-50%, -50%);
+      display:flex; flex-direction:column; align-items:center;
+      text-align:center;
+      cursor: pointer;
+      transition: transform 0.2s ease;
+      z-index: 5;
+    }
+    .t-point:hover { transform: translate(-50%, -50%) scale(1.15); }
+    
+    .t-dot{
+      width: 14px; height: 14px;
+      border-radius: 50%;
+      border: 3px solid var(--bg);
+      z-index: 2;
+      box-shadow: 0 0 10px rgba(0,0,0,.5);
+      transition: background 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease, transform 0.3s ease;
+    }
+    .t-label{
+      position: absolute;
+      top: -30px;
+      white-space: nowrap;
+      font-size: 13px;
+      font-weight: bold;
+      color: var(--muted);
+      transition: color 0.3s ease, text-shadow 0.3s ease;
+    }
+    .t-sub{
+      position: absolute;
+      top: 20px;
+      white-space: nowrap;
+      font-size: 11px;
+      color: var(--muted2);
+      transition: color 0.3s ease;
+    }
+
+    /* Active States */
+    .t-point.active .t-dot {
+      background: #fff !important;
+      border-color: var(--gold);
+      box-shadow: 0 0 15px var(--gold);
+      transform: scale(1.3);
+    }
+    .t-point.active .t-label {
+      color: #fff;
+      text-shadow: 0 0 12px rgba(229,193,0,.6);
+    }
+    .t-point.active .t-sub {
+      color: var(--gold);
+      font-weight: bold;
+    }
+
+    .t-context-box{
+      margin-top: 24px;
+      padding: 16px;
+      background: rgba(229,193,0,.08);
+      border-left: 3px solid var(--gold);
+      border-radius: 4px;
+      font-size: 13px;
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 80px;
+      transition: opacity 0.3s ease;
+    }
+    
+    /* Animations */
+    @keyframes flowDash {
+      to { stroke-dashoffset: 0; }
+    }
+    .anim-dash {
+      stroke-dasharray: 8,4;
+      stroke-dashoffset: 200;
+      animation: flowDash 3s linear infinite;
+    }
+    
+    @keyframes rotateGyre {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+  </style>
+</head>
+
+<body class="noscroll">
+
+  <!-- LANDING PAGE OVERLAY -->
+  <div id="landing">
+    <div class="landing-brand">V2G Multimedia × GVI Present</div>
+    <h1 class="landing-title">THE IVAN VAN SERTIMA PROTOCOL</h1>
+    <p class="landing-subtitle">
+      A digital excavation of the "Silence."<br>
+      Re-opening the case for Pre-Columbian African contact through evidence, geography, and the courage to question.
+    </p>
+    <button class="enter-btn" onclick="enterSite()">Initiate Protocol</button>
+  </div>
+
+  <!-- TOP NAV -->
+  <div class="topbar" role="banner">
+    <div class="wrap topbar-inner">
+      <div class="brand" aria-label="V2G x GVI Branding">
+        <div class="mark" aria-hidden="true"></div>
+        <div>
+          <h1>V2G Multimedia × GVI × The Invenity Cosmic</h1>
+          <p>Public Learning Resource • Melanin-rich knowledge design • “School That Never Closes” energy</p>
+        </div>
+      </div>
+
+      <nav aria-label="Primary">
+        <!-- Language Menu -->
+        <div class="lang-menu">
+          <button class="lang-btn" onclick="toggleLangMenu()" aria-label="Select Language">
+            <span id="currentLangLabel">🌐 EN</span>
+            <svg width="10" height="6" viewBox="0 0 10 6" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="lang-dropdown" id="langDropdown">
+            <div class="lang-opt" onclick="setLang('en')">English</div>
+            <div class="lang-opt" onclick="setLang('es')">Español (Spanish)</div>
+            <div class="lang-opt" onclick="setLang('fr')">Français (French)</div>
+            <div class="lang-opt" onclick="setLang('ar')">العربية (Arabic)</div>
+            <div class="lang-opt" onclick="setLang('yo')">Yorùbá</div>
+            <div class="lang-opt" onclick="setLang('ha')">Hausa</div>
+          </div>
+        </div>
+
+        <a class="chip" href="#about" data-key="nav_about">About</a>
+        <a class="chip" href="#work" data-key="nav_work">Key Work</a>
+        <a class="chip" href="#map" data-key="nav_map">Map & Timeline</a>
+        <a class="chip" href="#slides" data-key="nav_slides">Slide Deck</a>
+        <a class="chip primary" href="#study" data-key="nav_study">Study Pack</a>
+      </nav>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <header class="hero wrap" id="top">
+    <div class="hero-grid">
+      <div class="hero-card">
+        <div class="hero-inner">
+          <div class="kicker">
+            <span class="dot" aria-hidden="true"></span>
+            <span data-key="hero_kicker">Ivan Van Sertima • Redefining History</span>
+          </div>
+
+          <h2 data-key="hero_title">
+            Re-opening the historical record — with discipline, evidence, and a refusal to accept “silence” as proof.
+          </h2>
+
+          <p data-key="hero_desc">
+            This page introduces the life and scholarship of Ivan Van Sertima (1935–2009), best known for
+            <em>They Came Before Columbus</em> (1976), and his wider intellectual mission: challenging Eurocentric
+            assumptions about “discovery,” African navigation, and who gets to define credible evidence.
+          </p>
+
+          <div class="cta-row">
+            <a class="btn primary" href="#study" aria-label="Jump to study pack" data-key="btn_study">Enter the Study Pack</a>
+            <a class="btn" href="#map" aria-label="Jump to map" data-key="btn_map">View Map & Timeline</a>
+            <a class="btn ghost" href="#slides" aria-label="Jump to slides" data-key="btn_slides">Open Slides</a>
+          </div>
+
+          <div class="badge-row" aria-label="Key themes">
+            <span class="badge" data-key="badge_1">Pre-Columbian Contact</span>
+            <span class="badge" data-key="badge_2">Discovery vs Disclosure</span>
+            <span class="badge" data-key="badge_3">Evidence & Gatekeeping</span>
+            <span class="badge" data-key="badge_4">Rutgers Legacy</span>
+            <span class="badge" data-key="badge_5">Archive Preservation</span>
+          </div>
+        </div>
+      </div>
+
+      <aside class="portrait" aria-label="Melanin rich imagery panel">
+        <div class="svg-wrap" aria-hidden="true">
+          <!-- Stylized melanin-rich trio silhouette (inline SVG, no external assets) -->
+          <svg viewBox="0 0 700 520" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Melanin rich silhouettes">
+            <defs>
+              <radialGradient id="glow" cx="35%" cy="25%" r="70%">
+                <stop offset="0%" stop-color="rgba(229,193,0,.40)"/>
+                <stop offset="55%" stop-color="rgba(58,0,113,.30)"/>
+                <stop offset="100%" stop-color="rgba(0,0,0,0)"/>
+              </radialGradient>
+            </defs>
+            <rect x="0" y="0" width="700" height="520" fill="url(#glow)"/>
+            <!-- center figure -->
+            <path class="skin2" d="M360 116c58 0 104 46 104 104 0 35-18 66-45 85 55 22 94 75 94 137v50H207v-50c0-62 39-115 94-137-27-19-45-50-45-85 0-58 46-104 104-104z"/>
+            <path class="shine" d="M360 134c38 0 70 31 70 69 0 38-31 69-70 69-38 0-69-31-69-69 0-38 31-69 69-69z" opacity=".38"/>
+            <!-- left figure -->
+            <path class="skin1" d="M185 168c44 0 80 36 80 80 0 27-14 51-35 65 42 17 72 58 72 106v38H68v-38c0-48 30-89 72-106-21-14-35-38-35-65 0-44 36-80 80-80z" opacity=".95"/>
+            <!-- right figure -->
+            <path class="skin3" d="M535 168c44 0 80 36 80 80 0 27-14 51-35 65 42 17 72 58 72 106v38H418v-38c0-48 30-89 72-106-21-14-35-38-35-65 0-44 36-80 80-80z" opacity=".95"/>
+          </svg>
+        </div>
+        <div class="overlay" aria-hidden="true"></div>
+        <div class="caption">
+          <strong data-key="art_title">Melanin-Rich Knowledge Design</strong>
+          <span data-key="art_desc">
+            Afro-diasporic scholarship meets modern learning tools: infographics, slide decks, and study prompts you can remix
+            into V2G/GVI civic education projects.
+          </span>
+        </div>
+      </aside>
+    </div>
+  </header>
+
+  <!-- ABOUT -->
+  <section id="about" class="wrap" aria-label="About section">
+    <div class="section-title">
+      <div>
+        <h3 data-key="about_title">About this resource</h3>
+        <p data-key="about_desc">
+          A V2G-branded public learning page designed for clarity: what Van Sertima argued, why it mattered,
+          where mainstream criticism focused, and what his legacy implies about archives, power, and evidence.
+        </p>
+      </div>
+      <div class="badge-row" aria-hidden="true">
+        <span class="badge" data-key="about_badge1">Educational • Not legal advice</span>
+        <span class="badge" data-key="about_badge2">Source-guided learning</span>
+      </div>
+    </div>
+
+    <div class="grid">
+      <div class="card small">
+        <h4 data-key="who_title">Who he was</h4>
+        <p data-key="who_desc">
+          A Guyanese scholar (1935–2009) whose work challenged Eurocentric historical authority, especially around
+          Pre-Columbian trans-Atlantic contact and African civilization influence.
+        </p>
+      </div>
+
+      <div class="card small">
+        <h4 data-key="what_title">What he challenged</h4>
+        <p data-key="what_desc">
+          Not the date 1492, but the framing of “discovery” — and the assumption that African capability and navigation were
+          historically negligible.
+        </p>
+      </div>
+
+      <div class="card small">
+        <h4 data-key="why_title">Why it stays relevant</h4>
+        <p data-key="why_desc">
+          His work remains a case study in how institutions define evidence, how scholarship meets resistance,
+          and why preservation of Black intellectual archives is a civic duty.
+        </p>
+      </div>
+
+      <div class="card full">
+        <h4 data-key="disclaimer_title">Disclaimer (recommended for public use)</h4>
+        <p data-key="disclaimer_desc">
+          This page is for educational purposes and encourages critical thinking. It does not claim final authority on contested
+          archaeological questions. Readers are encouraged to consult primary sources, peer-reviewed literature, and tribal /
+          community knowledge systems where relevant.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- KEY WORK -->
+  <section id="work" class="wrap" aria-label="Key work section">
+    <div class="section-title">
+      <div>
+        <h3 data-key="work_title">Key Work & Core Questions</h3>
+        <p data-key="work_desc">Use these as your “research lens” for NotebookLM, Perplexity, classroom workshops, or community study circles.</p>
+      </div>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <h4 data-key="book_title">They Came Before Columbus (1976)</h4>
+        <p data-key="book_desc">
+          Van Sertima’s most famous book argues for African contact with the Americas prior to Columbus, drawing on multiple
+          evidence types (iconography, ocean currents, cultural parallels) and challenging the monopoly of European discovery narratives.
+        </p>
+      </div>
+
+      <div class="card">
+        <h4 data-key="disc_title">Discovery vs Disclosure</h4>
+        <p data-key="disc_desc">
+          A central civic lesson: “discovery” can mean “first recognized by Europe,” not “first presence.”
+          This distinction reframes how history is taught and how power shapes what becomes “official.”
+        </p>
+      </div>
+
+      <div class="card">
+        <h4 data-key="rutgers_title">Rutgers & the Journal</h4>
+        <p data-key="rutgers_desc">
+          Van Sertima’s institutional footprint includes editing and platform-building for interdisciplinary African civilization scholarship.
+          Study the ecosystem: how ideas spread, get contested, and survive through publishing and mentorship.
+        </p>
+      </div>
+
+      <div class="card">
+        <h4 data-key="archive_title">Archive Vulnerability</h4>
+        <p data-key="archive_desc">
+          A recurring concern in Black intellectual history is the loss, dispersal, or inaccessibility of research materials.
+          This section is designed to motivate digitization, community archiving, and responsible preservation workflows.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAP & TIMELINE -->
+  <section id="map" class="wrap" aria-label="Map and Timeline section">
+    <div class="section-title">
+      <div>
+        <h3 data-key="map_title">Geography & Time: The "Conveyor Belt"</h3>
+        <p data-key="map_desc">
+          Van Sertima argued that the Atlantic is a circulatory system. The <strong>North Atlantic Gyre</strong> acts as a natural conveyor belt, pulling vessels from West Africa to the Americas and circling back.
+        </p>
+      </div>
+    </div>
+
+    <div class="map-container">
+      <svg class="map-svg" viewBox="0 0 800 360" xmlns="http://www.w3.org/2000/svg" aria-label="Map showing Africa to Americas currents">
+        <defs>
+          <linearGradient id="oceanGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#0e0f2b" />
+            <stop offset="50%" stop-color="#1a1a3a" />
+            <stop offset="100%" stop-color="#0e0f2b" />
+          </linearGradient>
+          <filter id="glowDrop" x="-20%" y="-20%" width="140%" height="140%">
+            <feGaussianBlur stdDeviation="3" result="blur" />
+            <feComposite in="SourceGraphic" in2="blur" operator="over" />
+          </filter>
+        </defs>
+        
+        <!-- Background -->
+        <rect width="800" height="360" fill="url(#oceanGrad)" />
+        
+        <!-- REALISTIC CONTINENTS -->
+        <g fill="#2a2a45" stroke="#3A0071" stroke-width="1.5" opacity="0.6">
+            <!-- North America (East Coast -> Florida -> Gulf -> Yucatan) -->
+            <path d="M -50,0 L 150,0 L 180,60 L 190,90 C 190,90 200,105 180,110 C 160,115 150,110 140,120 C 130,130 140,140 150,145 C 160,150 160,160 170,170 C 180,180 190,185 200,190" />
+            
+            <!-- Central & South America (Panama -> Colombia -> Brazil Bulge) -->
+            <path d="M 200,190 C 210,195 210,205 220,210 C 230,215 280,220 320,230 C 360,240 370,250 350,280 C 330,310 300,360 300,360 L -50,360 Z" />
+
+            <!-- Caribbean Islands (Generic Arcs) -->
+            <path d="M 190,130 Q 210,125 230,135 T 260,150" fill="none" stroke-width="2" />
+            <path d="M 170,125 L 180,125" fill="none" stroke-width="2" /> <!-- Cuba-ish -->
+
+            <!-- Europe (Spain/Portugal) & Africa (Morocco -> West Africa Bulge -> Gulf of Guinea) -->
+            <path d="M 680,0 L 650,60 C 640,70 630,75 660,75 C 690,75 680,65 680,60 L 700,50 L 850,50 L 850,360 L 680,360 C 680,360 700,250 720,200 C 740,150 660,180 640,180 C 620,180 580,160 580,140 C 580,120 620,100 630,90 C 640,80 650,75 650,60" />
+        </g>
+        
+        <!-- Continent Labels -->
+        <text x="80" y="80" fill="rgba(255,255,255,0.1)" font-size="20" font-weight="bold">NORTH AMERICA</text>
+        <text x="140" y="300" fill="rgba(255,255,255,0.1)" font-size="20" font-weight="bold">SOUTH AMERICA</text>
+        <text x="700" y="140" fill="rgba(255,255,255,0.1)" font-size="20" font-weight="bold">AFRICA</text>
+        <text x="700" y="40" fill="rgba(255,255,255,0.1)" font-size="14" font-weight="bold">EUROPE</text>
+
+
+        <!-- THE CONVEYOR BELT (North Atlantic Gyre Background) -->
+        <!-- Adjusted to fit new landmasses -->
+        <path d="M 600,140 
+                 C 580,240 450,260 350,250 
+                 C 250,240 200,200 200,160 
+                 C 200,100 350,80 450,80 
+                 C 550,80 600,100 600,140 Z" 
+              fill="none" stroke="rgba(229,193,0,0.08)" stroke-width="1" stroke-dasharray="4,4" />
+              
+        <!-- Decorative Gyre Arrows -->
+        <path d="M 350,250 L 340,245 M 350,250 L 340,255" stroke="rgba(229,193,0,0.12)" stroke-width="2" fill="none" /> 
+        <path d="M 450,80 L 460,75 M 450,80 L 460,85" stroke="rgba(229,193,0,0.12)" stroke-width="2" fill="none" /> 
+
+
+        <!-- LAYER 1200 BCE: Olmec Rise & The Current "Highway" -->
+        <g id="layer-1200" class="map-layer active">
+            <!-- Canary Current -> North Equatorial Current (West Africa to Gulf of Mexico) -->
+            <path d="M 590,130 Q 560,200 400,200 T 160,145" 
+                  fill="none" stroke="#E5C100" stroke-width="2.5" class="anim-dash" opacity="0.8" />
+            
+            <!-- Arrow Head landing in Gulf (near La Venta) -->
+            <polygon points="160,145 175,138 175,152" fill="#E5C100" opacity="0.9" />
+            
+            <text x="380" y="220" fill="#E5C100" font-size="11" text-anchor="middle" opacity="0.8">North Equatorial Current</text>
+            
+            <!-- Olmec Marker (Gulf of Mexico) -->
+            <circle cx="150" cy="145" r="8" fill="#E5C100" filter="url(#glowDrop)" />
+            <circle cx="150" cy="145" r="16" fill="none" stroke="#E5C100" opacity="0.3">
+                <animate attributeName="r" from="8" to="30" dur="2s" repeatCount="indefinite"/>
+                <animate attributeName="opacity" from="0.6" to="0" dur="2s" repeatCount="indefinite"/>
+            </circle>
+            
+            <text x="150" y="115" fill="#E5C100" font-size="16" font-weight="bold" text-anchor="middle">Olmecs</text>
+            <text x="150" y="180" fill="#fff" font-size="11" text-anchor="middle" opacity="0.8">Gulf of Mexico</text>
+            
+            <!-- Departure (Senegal/Mali Coast) -->
+            <circle cx="585" cy="140" r="4" fill="#3A0071" stroke="#fff" stroke-width="2" />
+            <text x="610" y="130" fill="#fff" font-size="12" opacity="0.7">West Africa</text>
+        </g>
+
+        <!-- LAYER 400 BCE: Olmec Peak/Decline -->
+        <g id="layer-400" class="map-layer">
+            <!-- Full Gyre visible but faint -->
+            <path d="M 600,140 C 580,240 450,260 350,250 C 250,240 200,200 200,160 C 200,100 350,80 450,80" 
+                  fill="none" stroke="#555" stroke-width="2" stroke-dasharray="4,4" opacity="0.5"/>
+            
+            <circle cx="150" cy="145" r="6" fill="#888" stroke="#E5C100" stroke-width="2" />
+            
+            <!-- Spread Markers -->
+            <circle cx="140" cy="160" r="4" fill="#555" /> <!-- Oaxaca -->
+            <circle cx="170" cy="155" r="4" fill="#555" /> <!-- Yucatan -->
+            <circle cx="130" cy="130" r="4" fill="#555" /> <!-- Central Mexico -->
+            
+            <text x="150" y="115" fill="#bbb" font-size="14" font-weight="bold" text-anchor="middle">Olmec Influence</text>
+            <text x="150" y="200" fill="#aaa" font-size="11" text-anchor="middle" opacity="0.8">Culture established & spreading.</text>
+        </g>
+
+        <!-- LAYER 1311 CE: Mali Voyages -->
+        <g id="layer-1311" class="map-layer">
+             <!-- Path from Mali to Brazil (Recife area) -->
+             <path d="M 590,140 Q 560,200 500,220 T 350,250" 
+                   fill="none" stroke="#A878FF" stroke-width="3" class="anim-dash" />
+             
+             <circle cx="590" cy="140" r="6" fill="#3A0071" stroke="#A878FF" stroke-width="2" />
+             <text x="630" y="125" fill="#A878FF" font-size="14" font-weight="bold">Mali Empire</text>
+             
+             <!-- Landing in Brazil -->
+             <circle cx="350" cy="250" r="6" fill="#A878FF" />
+             <polygon points="350,250 365,242 365,258" fill="#A878FF" opacity="0.9" transform="rotate(170 350 250)" /> <!-- Arrow head -->
+
+             <text x="350" y="280" fill="#fff" font-size="12" text-anchor="middle">N.E. Brazil</text>
+             
+             <text x="480" y="200" fill="#A878FF" font-size="11" text-anchor="middle" opacity="0.9">Abubakari II Voyage (1311)</text>
+        </g>
+
+        <!-- LAYER 1492 CE: Columbus -->
+        <g id="layer-1492" class="map-layer">
+             <!-- Southern Route (Canary -> Caribbean) -->
+             <path d="M 660,70 Q 600,120 400,120 T 230,140" 
+                   fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="2,2" />
+             
+             <circle cx="660" cy="70" r="5" fill="#fff" />
+             <text x="680" y="70" fill="#fff" font-size="12">Spain</text>
+             
+             <circle cx="230" cy="140" r="5" fill="#fff" />
+             <text x="230" y="170" fill="#fff" font-size="12" text-anchor="middle">Hispaniola</text>
+             
+             <text x="450" y="100" fill="#fff" font-size="11" text-anchor="middle" opacity="0.7">Columbus (1492)</text>
+        </g>
+
+      </svg>
+    </div>
+
+    <!-- Timeline Component -->
+    <div class="card full" style="margin-top:0;">
+      <h4 style="margin-bottom:24px; color:var(--gold);" data-key="time_title">Timeline: Select a Point to Update Map</h4>
+      <div class="timeline-vis">
+        <!-- The Line -->
+        <div class="t-bar"></div>
+
+        <!-- 1200 BCE: Olmecs -->
+        <div class="t-point active" style="left: 10%;" onclick="updateMap(0)" id="tp-0">
+          <div class="t-label">1200 BCE</div>
+          <div class="t-dot" style="background:var(--gold);"></div>
+          <div class="t-sub" data-key="time_1">Rise of Olmecs</div>
+        </div>
+
+        <!-- 400 BCE: Olmec Decline -->
+        <div class="t-point" style="left: 35%;" onclick="updateMap(1)" id="tp-1">
+          <div class="t-label" style="color:var(--muted); top:-25px;">400 BCE</div>
+          <div class="t-dot" style="background:var(--muted);"></div>
+          <div class="t-sub" data-key="time_2">Peak / Spread</div>
+        </div>
+
+        <!-- 1311 CE: Abubakari II (Speculative) -->
+        <div class="t-point" style="left: 75%;" onclick="updateMap(2)" id="tp-2">
+          <div class="t-label" style="color:var(--purple); top:-25px;">1311 CE</div>
+          <div class="t-dot" style="background:var(--purple); border-color:var(--muted);"></div>
+          <div class="t-sub" data-key="time_3">Mali / Abubakari II</div>
+        </div>
+
+        <!-- 1492 CE: Columbus -->
+        <div class="t-point" style="left: 90%;" onclick="updateMap(3)" id="tp-3">
+          <div class="t-label" style="color:#aaa; top:-25px;">1492 CE</div>
+          <div class="t-dot" style="background:#888;"></div>
+          <div class="t-sub" data-key="time_4">Columbus</div>
+        </div>
+
+        <!-- Visualization of the Gap -->
+        <div style="position:absolute; top:45px; left:10%; width:80%; height:1px; border-bottom:1px dashed rgba(255,255,255,.1); pointer-events:none;"></div>
+      </div>
+      
+      <div id="mapContext" class="t-context-box">
+        <!-- Default Content -->
+        <strong>1200 BCE: The Conveyor Belt.</strong><br>
+        This map visualizes the North Atlantic Gyre—a circular system of currents. The southern curve (North Equatorial Current) flows naturally from West Africa to the Americas. Van Sertima argued this "marine conveyor belt" made ancient contact not just possible, but inevitable for any seafaring culture in the region.
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SLIDES -->
+  <section id="slides" class="wrap" aria-label="Slides section">
+    <div class="section-title">
+      <div>
+        <h3 data-key="slide_deck_title">Mini Slide Deck (Public Teaching Version)</h3>
+        <p data-key="slide_deck_desc">
+          Use this as a foundation for a longer V2G workshop deck. You can export these bullets into Canva or Google Slides.
+        </p>
+      </div>
+    </div>
+
+    <div class="slider" role="region" aria-label="Slide deck">
+      <div class="slides" id="slidesTrack" aria-live="polite">
+        <article class="slide" aria-label="Slide 1">
+          <h4 data-key="s1_title">Slide 1 — Who Ivan Van Sertima Was</h4>
+          <p data-key="s1_p">
+            Ivan Van Sertima (1935–2009) was a Guyanese scholar known for challenging Eurocentric historical narratives,
+            especially around pre-Columbian trans-Atlantic contact and African global influence.
+          </p>
+          <div class="bullets">
+            <div class="bullet" data-key="s1_b1">Focus: evidence, method, and who gets to define “credible history.”</div>
+            <div class="bullet" data-key="s1_b2">Impact: reshaped questions scholars and citizens feel permitted to ask.</div>
+          </div>
+        </article>
+
+        <article class="slide" aria-label="Slide 2">
+          <h4 data-key="s2_title">Slide 2 — They Came Before Columbus (1976)</h4>
+          <p data-key="s2_p">
+            His most influential book argues that African presence and contact in the Americas preceded European arrival—challenging
+            a single-story model of “discovery.”
+          </p>
+          <div class="bullets">
+            <div class="bullet" data-key="s2_b1">Evidence types often discussed: iconography, ocean currents, cultural parallels.</div>
+            <div class="bullet" data-key="s2_b2">Important nuance: contact ≠ colonization (often misunderstood).</div>
+          </div>
+        </article>
+
+        <article class="slide" aria-label="Slide 3">
+          <h4 data-key="s3_title">Slide 3 — Discovery vs Disclosure</h4>
+          <p data-key="s3_p">
+            Van Sertima’s work highlights that “discovery” can be political language—meaning “first recognized by Europe,” not
+            “first presence.”
+          </p>
+          <div class="bullets">
+            <div class="bullet" data-key="s3_b1">Civic takeaway: language shapes memory, memory shapes policy.</div>
+            <div class="bullet" data-key="s3_b2">Teach: how framing can erase civilizations without needing to “disprove” them.</div>
+          </div>
+        </article>
+
+        <article class="slide" aria-label="Slide 4">
+          <h4 data-key="s4_title">Slide 4 — Legacy, Archives, and the Duty to Preserve</h4>
+          <p data-key="s4_p">
+            Across the diaspora, intellectual archives are often under-preserved. A key future-facing lesson is building
+            digitized, community-owned repositories so scholarship can’t be easily lost, scattered, or ignored.
+          </p>
+          <div class="bullets">
+            <div class="bullet" data-key="s4_b1">Action: digitize notes, cite sources, publish bibliographies, preserve correspondence.</div>
+            <div class="bullet" data-key="s4_b2">V2G practice: turn research into public study packs + infographics + workshops.</div>
+          </div>
+        </article>
+      </div>
+
+      <div class="slider-controls">
+        <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;">
+          <button class="btn" type="button" id="prevBtn" aria-label="Previous slide">← Prev</button>
+          <button class="btn" type="button" id="nextBtn" aria-label="Next slide">Next →</button>
+          <span style="color:var(--muted2);font-size:12px;font-family:var(--mono);" id="slideCounter">1 / 4</span>
+        </div>
+        <div class="dots" aria-label="Slide navigation dots" id="dots"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STUDY PACK -->
+  <section id="study" class="wrap" aria-label="Study pack section">
+    <div class="section-title">
+      <div>
+        <h3 data-key="curric_title">The Van Sertima Curriculum</h3>
+        <p data-key="curric_desc">
+          To understand the work, you must understand the roots. This section covers his intellectual lineage, his essential library beyond the famous best-seller, and the core pillars of his teaching methodology.
+        </p>
+      </div>
+    </div>
+
+    <!-- ROW 1: ROOTS & INFLUENCES -->
+    <div class="grid" style="margin-bottom:20px;">
+      <div class="card full">
+        <h4 style="color:var(--gold); border-bottom:1px solid var(--line); padding-bottom:10px; margin-bottom:14px;" data-key="lineage_title">I. The Intellectual Lineage (His Teachers & Peers)</h4>
+        <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:20px;">
+          
+          <a href="https://en.wikipedia.org/wiki/Cheikh_Anta_Diop" target="_blank" rel="noopener" style="display:block; text-decoration:none; background:rgba(0,0,0,.3); padding:16px; border-radius:12px; border:1px solid rgba(255,255,255,.05); transition:background .2s;">
+            <strong style="color:#fff; display:block; margin-bottom:6px;">Cheikh Anta Diop (The Titan) ↗</strong>
+            <p style="font-size:13px; color:var(--muted); margin:0;" data-key="diop_desc">
+              Senegalese physicist & historian. Van Sertima considered himself a continuator of Diop's work, particularly the scientific defense of Egypt as an African civilization.
+            </p>
+          </a>
+
+          <a href="https://en.wikipedia.org/wiki/John_G._Jackson_(writer)" target="_blank" rel="noopener" style="display:block; text-decoration:none; background:rgba(0,0,0,.3); padding:16px; border-radius:12px; border:1px solid rgba(255,255,255,.05); transition:background .2s;">
+            <strong style="color:#fff; display:block; margin-bottom:6px;">John G. Jackson (The Elder) ↗</strong>
+            <p style="font-size:13px; color:var(--muted); margin:0;" data-key="jackson_desc">
+              Author of <em>Introduction to African Civilizations</em>. A mentor figure who maintained the "old guard" tradition of rigorous, independent Black scholarship when the academy excluded it.
+            </p>
+          </a>
+
+          <a href="https://en.wikipedia.org/wiki/Jan_Carew" target="_blank" rel="noopener" style="display:block; text-decoration:none; background:rgba(0,0,0,.3); padding:16px; border-radius:12px; border:1px solid rgba(255,255,255,.05); transition:background .2s;">
+            <strong style="color:#fff; display:block; margin-bottom:6px;">Jan Carew (The Guide) ↗</strong>
+            <p style="font-size:13px; color:var(--muted); margin:0;" data-key="carew_desc">
+              Fellow Guyanese scholar/novelist. Deeply influenced Van Sertima’s understanding of the Caribbean and the pre-Columbian landscape from an indigenous perspective.
+            </p>
+          </a>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- ROW 2: THE LIBRARY -->
+    <div class="grid" style="margin-bottom:20px;">
+      <div class="card full">
+        <h4 style="color:var(--gold); border-bottom:1px solid var(--line); padding-bottom:10px; margin-bottom:14px;" data-key="lib_title">II. The Essential Library (Beyond "Columbus")</h4>
+        
+        <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:14px;">
+          
+          <a href="https://www.allbookstores.com/Ivan-Van-Sertima/author" target="_blank" rel="noopener" style="display:block; padding:14px; background:linear-gradient(135deg, #1a1a3a, #0b0b22); border:1px solid rgba(168,120,255,.2); border-radius:12px; transition:transform .2s;" onmouseover="this.style.transform='translateY(-3px)'" onmouseout="this.style.transform='translateY(0)'">
+            <span style="font-size:11px; color:var(--gold); letter-spacing:1px; text-transform:uppercase;">Crucial</span>
+            <h5 style="margin:6px 0; font-size:15px; color:#fff;" data-key="book1_t">Blacks in Science: Ancient & Modern ↗</h5>
+            <p style="font-size:12px; color:var(--muted); line-height:1.4;" data-key="book1_d">Demolishes the myth that Africa contributed nothing to technology.</p>
+          </a>
+
+          <a href="https://www.allbookstores.com/Ivan-Van-Sertima/author" target="_blank" rel="noopener" style="display:block; padding:14px; background:linear-gradient(135deg, #1a1a3a, #0b0b22); border:1px solid rgba(168,120,255,.2); border-radius:12px; transition:transform .2s;" onmouseover="this.style.transform='translateY(-3px)'" onmouseout="this.style.transform='translateY(0)'">
+            <span style="font-size:11px; color:var(--gold); letter-spacing:1px; text-transform:uppercase;">Historical</span>
+            <h5 style="margin:6px 0; font-size:15px; color:#fff;" data-key="book2_t">Golden Age of the Moor ↗</h5>
+            <p style="font-size:12px; color:var(--muted); line-height:1.4;" data-key="book2_d">Corrects the whitewashing of the Moorish period in Europe.</p>
+          </a>
+
+          <a href="https://www.allbookstores.com/Ivan-Van-Sertima/author" target="_blank" rel="noopener" style="display:block; padding:14px; background:linear-gradient(135deg, #1a1a3a, #0b0b22); border:1px solid rgba(168,120,255,.2); border-radius:12px; transition:transform .2s;" onmouseover="this.style.transform='translateY(-3px)'" onmouseout="this.style.transform='translateY(0)'">
+            <span style="font-size:11px; color:var(--gold); letter-spacing:1px; text-transform:uppercase;">Foundation</span>
+            <h5 style="margin:6px 0; font-size:15px; color:#fff;" data-key="book3_t">Egypt Revisited ↗</h5>
+            <p style="font-size:12px; color:var(--muted); line-height:1.4;" data-key="book3_d">Challenges the "Caucasoid" categorization of Ancient Egypt.</p>
+          </a>
+
+          <a href="https://www.allbookstores.com/Ivan-Van-Sertima/author" target="_blank" rel="noopener" style="display:block; padding:14px; background:linear-gradient(135deg, #1a1a3a, #0b0b22); border:1px solid rgba(168,120,255,.2); border-radius:12px; transition:transform .2s;" onmouseover="this.style.transform='translateY(-3px)'" onmouseout="this.style.transform='translateY(0)'">
+            <span style="font-size:11px; color:var(--gold); letter-spacing:1px; text-transform:uppercase;">Analysis</span>
+            <h5 style="margin:6px 0; font-size:15px; color:#fff;" data-key="book4_t">Early America Revisited ↗</h5>
+            <p style="font-size:12px; color:var(--muted); line-height:1.4;" data-key="book4_d">Follow-up to "They Came Before," addressing critics.</p>
+          </a>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- ROW 3: TEACHINGS & METHODOLOGY -->
+    <div class="grid">
+      <div class="card">
+        <h4 style="color:var(--gold);" data-key="teach_title">III. Core Teachings (Methodology)</h4>
+        <ul style="padding-left:16px; margin:0; color:var(--muted); font-size:13px; line-height:1.7;">
+          <li style="margin-bottom:8px;" data-key="teach_1"><strong>The "Jig-Saw" Method:</strong> History cannot be solved by archaeologists alone. You must consult botanists, oceanographers, and linguists.</li>
+          <li style="margin-bottom:8px;" data-key="teach_2"><strong>Diffusion vs. Invention:</strong> Contact stimulates ideas; it doesn't just replace local invention.</li>
+          <li style="margin-bottom:8px;" data-key="teach_3"><strong>The "Silence" is not Proof:</strong> Absence of European records does not mean an event didn't happen.</li>
+        </ul>
+      </div>
+
+      <div class="card" style="background:linear-gradient(180deg, rgba(7,7,18,0.6), rgba(58,0,113,.1)); border-color:var(--purple);">
+        <h4 style="color:#fff;" data-key="civic_title">IV. The Civic Challenge (Application)</h4>
+        <p style="font-size:12px; color:var(--muted); margin-bottom:14px;" data-key="civic_desc">
+          How to apply the "School That Never Closes" mindset to your daily life.
+        </p>
+        
+        <div style="display:flex; flex-direction:column; gap:12px;">
+          <div style="padding:10px; border-radius:8px; background:rgba(255,255,255,.03); border:1px dashed rgba(229,193,0,.2);">
+            <strong style="color:var(--gold); font-size:12px; display:block; margin-bottom:4px;" data-key="prot_a_t">PROTOCOL A: THE AUDIT</strong>
+            <span style="font-size:12px; color:var(--text);" data-key="prot_a_d">Check your local library. Are his books on the shelf? If not, request them.</span>
+          </div>
+          
+          <div style="padding:10px; border-radius:8px; background:rgba(255,255,255,.03); border:1px dashed rgba(229,193,0,.2);">
+            <strong style="color:var(--gold); font-size:12px; display:block; margin-bottom:4px;" data-key="prot_b_t">PROTOCOL B: THE DINNER TABLE</strong>
+            <span style="font-size:12px; color:var(--text);" data-key="prot_b_d">Teach one fact from the Map Section to a family member this week. Knowledge dies if it stays online.</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="card full" style="text-align:center; padding:40px 20px; border:1px solid rgba(229,193,0,.2); background: radial-gradient(circle at 50% 50%, #15152a 0%, #070712 100%); transition:transform 0.3s ease, box-shadow 0.3s ease;" onmouseover="this.style.boxShadow='0 0 30px rgba(58,0,113,.4)'" onmouseout="this.style.boxShadow='0 10px 26px rgba(0,0,0,.28)'">
+        <h4 style="color:var(--muted2); font-size:11px; letter-spacing:2px; text-transform:uppercase; margin-bottom:24px;">V2G × GVI × The Invenity Cosmic • Frequency</h4>
+        
+        <div style="font-size:18px; line-height:1.6; color:#fff; max-width:680px; margin:0 auto 30px; font-style:italic;" data-key="quote">
+          "The school that never closes is the mind that never stops asking.<br>We do not study history to memorize dates;<br>we study to remember our capacity."
+        </div>
+        
+        <div style="width:60px; height:2px; background:var(--gold); margin:0 auto 30px; opacity:0.3;"></div>
+
+        <div style="display:flex; justify-content:center; gap:12px; flex-wrap:wrap;">
+          <a href="https://www.v2gmultimedia.com" target="_blank" rel="noopener" class="chip primary" style="padding:12px 20px; font-size:13px;">V2GMultimedia.com</a>
+          <a href="https://www.theinvenitycosmic.com" target="_blank" rel="noopener" class="chip" style="padding:12px 20px; font-size:13px;">TheInvenityCosmic.com</a>
+          <a href="https://www.nahucegvi.org" target="_blank" rel="noopener" class="chip" style="padding:12px 20px; font-size:13px;">NahuceGVI.org</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER - FIXED -->
+  <footer class="fixed-footer" aria-label="Footer">
+    <div class="wrap footer-inner">
+       <div class="legal-text">
+          <p data-key="legal">
+            <strong>Legal Disclaimer:</strong> This resource is for research only. Not legal advice. Do your own due diligence. 
+            Creators assume no liability for errors or actions taken.
+          </p>
+          <p>© 2026 and Beyond • V2G Multimedia x GVI</p>
+       </div>
+       <a class="chip primary" href="#top">Back to Top</a>
+    </div>
+  </footer>
+
+  <script>
+    function enterSite() {
+        const landing = document.getElementById('landing');
+        landing.classList.add('hidden');
+        document.body.classList.remove('noscroll');
+    }
+
+    let currentLang = 'en';
+
+    // MAP INTERACTIVITY
+    const mapData = [
+      {
+        id: 'layer-1200',
+        text: '<strong>1200 BCE: The Conveyor Belt.</strong><br>This map visualizes the North Atlantic Gyre—a circular system of currents. The southern curve (North Equatorial Current) flows naturally from West Africa to the Americas. Van Sertima argued this "marine conveyor belt" made ancient contact not just possible, but inevitable for any seafaring culture in the region.'
+      },
+      {
+        id: 'layer-400',
+        text: '<strong>400 BCE: Influence & Spread.</strong><br>By this era, the Olmec civilization was well-established. The circular nature of the currents meant that while getting TO the Americas was natural via the southern route, returning required knowledge of the northern route (Gulf Stream).'
+      },
+      {
+        id: 'layer-1311',
+        text: '<strong>1311 CE: The Mandingo Voyage (Hypothesis).</strong><br>Historical accounts cite Mansa Abubakari II of Mali abdicating his throne to lead an expedition of 2,000 ships. The map shows the Canary Current feeding into the Equatorial current, a direct path to Northeastern South America (Brazil).'
+      },
+      {
+        id: 'layer-1492',
+        text: '<strong>1492 CE: The "Discovery" Narrative.</strong><br>Columbus utilized the trade winds (part of this same gyre system). His voyages were late arrivals on a highway that nature had built millions of years prior.'
+      }
+    ];
+
+    /* LANGUAGE SWITCHER LOGIC */
+    function toggleLangMenu() {
+      const dd = document.getElementById('langDropdown');
+      dd.classList.toggle('show');
+    }
+
+    window.onclick = function(event) {
+      if (!event.target.closest('.lang-menu')) {
+        const dropdowns = document.getElementsByClassName("lang-dropdown");
+        for (let i = 0; i < dropdowns.length; i++) {
+          dropdowns[i].classList.remove('show');
+        }
+      }
+    }
+
+    const translations = {
+      en: {
+        label: "🌐 EN",
+        nav_about: "About", nav_work: "Key Work", nav_map: "Map & Timeline", nav_slides: "Slide Deck", nav_study: "Study Pack",
+        hero_kicker: "Ivan Van Sertima • Redefining History",
+        hero_title: "Re-opening the historical record — with discipline, evidence, and a refusal to accept “silence” as proof.",
+        hero_desc: "This page introduces the life and scholarship of Ivan Van Sertima (1935–2009), best known for 'They Came Before Columbus' (1976), and his wider intellectual mission: challenging Eurocentric assumptions about “discovery,” African navigation, and who gets to define credible evidence.",
+        btn_study: "Enter the Study Pack", btn_map: "View Map & Timeline", btn_slides: "Open Slides",
+        badge_1: "Pre-Columbian Contact", badge_2: "Discovery vs Disclosure", badge_3: "Evidence & Gatekeeping", badge_4: "Rutgers Legacy", badge_5: "Archive Preservation",
+        art_title: "Melanin-Rich Knowledge Design", art_desc: "Afro-diasporic scholarship meets modern learning tools: infographics, slide decks, and study prompts you can remix into V2G/GVI civic education projects.",
+        about_title: "About this resource", about_desc: "A V2G-branded public learning page designed for clarity: what Van Sertima argued, why it mattered, where mainstream criticism focused, and what his legacy implies about archives, power, and evidence.",
+        about_badge1: "Educational • Not legal advice", about_badge2: "Source-guided learning",
+        who_title: "Who he was", who_desc: "A Guyanese scholar (1935–2009) whose work challenged Eurocentric historical authority.",
+        what_title: "What he challenged", what_desc: "Not the date 1492, but the framing of “discovery” — and the assumption that African capability was negligible.",
+        why_title: "Why it stays relevant", why_desc: "His work remains a case study in how institutions define evidence and how scholarship meets resistance.",
+        disclaimer_title: "Disclaimer", disclaimer_desc: "This page is for educational purposes. Readers are encouraged to consult primary sources.",
+        work_title: "Key Work & Core Questions", work_desc: "Use these as your research lens for NotebookLM, Perplexity, or community study circles.",
+        book_title: "They Came Before Columbus (1976)", book_desc: "Argues for African contact with the Americas prior to Columbus using iconography, botany, and ocean currents.",
+        disc_title: "Discovery vs Disclosure", disc_desc: "A central civic lesson: “discovery” can mean “first recognized by Europe,” not “first presence.”",
+        rutgers_title: "Rutgers & the Journal", rutgers_desc: "His institutional footprint includes editing and platform-building for interdisciplinary African civilization scholarship.",
+        archive_title: "Archive Vulnerability", archive_desc: "A recurring concern is the loss or inaccessibility of research materials. We must digitize and preserve.",
+        map_title: "Geography & Time: The Conveyor Belt", map_desc: "Van Sertima argued that the Atlantic is a circulatory system. The North Atlantic Gyre acts as a natural conveyor belt.",
+        time_title: "Timeline: Select a Point", time_1: "Rise of Olmecs", time_2: "Peak / Spread", time_3: "Mali / Abubakari II", time_4: "Columbus",
+        map_ctx_0: "<strong>1200 BCE: The Conveyor Belt.</strong><br>This map visualizes the North Atlantic Gyre. The southern curve flows naturally from West Africa to the Americas, making ancient contact plausible.",
+        map_ctx_1: "<strong>400 BCE: Influence & Spread.</strong><br>By this era, the Olmec civilization was well-established. Currents facilitated one-way travel easily, but return required specific knowledge.",
+        map_ctx_2: "<strong>1311 CE: The Mandingo Voyage.</strong><br>Historical accounts cite Mansa Abubakari II of Mali leading an expedition of 2,000 ships. The Canary Current feeds directly into the Equatorial current to Brazil.",
+        map_ctx_3: "<strong>1492 CE: The 'Discovery'.</strong><br>Columbus utilized the trade winds. His voyages were late arrivals on a highway nature built millions of years prior.",
+        slide_deck_title: "Mini Slide Deck", slide_deck_desc: "Use this as a foundation for a longer V2G workshop deck.",
+        s1_title: "Slide 1 — Who Ivan Van Sertima Was", s1_p: "A Guyanese scholar known for challenging Eurocentric historical narratives.", s1_b1: "Focus: evidence, method, and 'credible history'.", s1_b2: "Impact: reshaped questions citizens feel permitted to ask.",
+        s2_title: "Slide 2 — They Came Before Columbus", s2_p: "Argues African presence preceded European arrival.", s2_b1: "Evidence: iconography, currents, botany.", s2_b2: "Nuance: contact ≠ colonization.",
+        s3_title: "Slide 3 — Discovery vs Disclosure", s3_p: "'Discovery' is political language for 'European recognition'.", s3_b1: "Language shapes memory and policy.", s3_b2: "Teach: framing can erase civilizations.",
+        s4_title: "Slide 4 — Legacy & Archives", s4_p: "Intellectual archives are under-preserved.", s4_b1: "Action: digitize notes, cite sources.", s4_b2: "V2G practice: turn research into public study packs.",
+        curric_title: "The Van Sertima Curriculum", curric_desc: "Understand the roots, the library, and the methodology.",
+        lineage_title: "I. The Intellectual Lineage", diop_desc: "Senegalese physicist. Van Sertima continued his work on Egypt as an African civilization.", jackson_desc: "Author of Introduction to African Civilizations. A mentor who maintained rigorous scholarship.", carew_desc: "Guyanese scholar. Influenced views on the Caribbean and indigenous perspectives.",
+        lib_title: "II. The Essential Library", book1_t: "Blacks in Science", book1_d: "Demolishes the myth Africa contributed nothing to technology.", book2_t: "Golden Age of the Moor", book2_d: "Corrects the whitewashing of the Moorish period in Europe.", book3_t: "Egypt Revisited", book3_d: "Challenges the 'Caucasoid' categorization of Ancient Egypt.", book4_t: "Early America Revisited", book4_d: "Follow-up addressing critics and new findings.",
+        teach_title: "III. Core Teachings", teach_1: "Jig-Saw Method: Consult botanists, oceanographers, linguists.", teach_2: "Diffusion vs Invention: Contact stimulates ideas, doesn't replace them.", teach_3: "Silence is not Proof: Absence of European records isn't absence of events.",
+        civic_title: "IV. The Civic Challenge", civic_desc: "Apply the 'School That Never Closes' mindset.", prot_a_t: "PROTOCOL A: THE AUDIT", prot_a_d: "Check your library. Are his books there? Request them.", prot_b_t: "PROTOCOL B: DINNER TABLE", prot_b_d: "Teach one fact from the Map Section to family.",
+        quote: "\"The school that never closes is the mind that never stops asking. We do not study history to memorize dates; we study to remember our capacity.\"",
+        legal: "<strong>Legal Disclaimer:</strong> Research only. Not legal advice. Do your own due diligence. Creators assume no liability."
+      },
+      es: {
+        label: "🌐 ES",
+        nav_about: "Sobre", nav_work: "Obra Clave", nav_map: "Mapa y Cronología", nav_slides: "Diapositivas", nav_study: "Guía de Estudio",
+        hero_kicker: "Ivan Van Sertima • Redefiniendo la Historia",
+        hero_title: "Reabriendo el registro histórico — con disciplina, evidencia y un rechazo a aceptar el “silencio” como prueba.",
+        hero_desc: "Esta página presenta la vida y erudición de Ivan Van Sertima (1935–2009), conocido por 'They Came Before Columbus', y su misión: desafiar las suposiciones eurocéntricas sobre la navegación africana.",
+        btn_study: "Entrar a la Guía", btn_map: "Ver Mapa", btn_slides: "Abrir Diapositivas",
+        badge_1: "Contacto Precolombino", badge_2: "Descubrimiento vs Revelación", badge_3: "Evidencia y Control", badge_4: "Legado Rutgers", badge_5: "Archivos",
+        art_title: "Diseño de Conocimiento Rico en Melanina", art_desc: "Erudición afrodiaspórica y herramientas modernas: infografías y guías para la educación cívica V2G/GVI.",
+        about_title: "Sobre este recurso", about_desc: "Una página de aprendizaje público de V2G diseñada para la claridad: lo que argumentó Van Sertima y por qué importa su legado.",
+        about_badge1: "Educativo • No consejo legal", about_badge2: "Aprendizaje guiado",
+        who_title: "Quién era", who_desc: "Un erudito guyanés cuyo trabajo desafió la autoridad histórica eurocéntrica.",
+        what_title: "Qué desafió", what_desc: "No la fecha 1492, sino el marco del “descubrimiento” y la suposición de incapacidad africana.",
+        why_title: "Por qué es relevante", why_desc: "Su trabajo muestra cómo las instituciones definen la evidencia y cómo la erudición enfrenta resistencia.",
+        disclaimer_title: "Descargo de responsabilidad", disclaimer_desc: "Propósitos educativos. Se anima a consultar fuentes primarias.",
+        work_title: "Obra Clave y Preguntas", work_desc: "Úselo como lente de investigación para NotebookLM o círculos de estudio.",
+        book_title: "They Came Before Columbus", book_desc: "Argumenta el contacto africano con las Américas antes de Colón usando iconografía, botánica y corrientes.",
+        disc_title: "Descubrimiento vs Revelación", disc_desc: "Lección cívica: “descubrimiento” puede significar “primero reconocido por Europa”, no “primera presencia”.",
+        rutgers_title: "Rutgers y el Journal", rutgers_desc: "Su huella institucional incluye la edición y construcción de plataformas para la civilización africana.",
+        archive_title: "Vulnerabilidad del Archivo", archive_desc: "Una preocupación recurrente es la pérdida de materiales de investigación. Debemos digitalizar y preservar.",
+        map_title: "Geografía y Tiempo: La Cinta Transportadora", map_desc: "Van Sertima argumentó que el Atlántico es un sistema circulatorio. El Giro del Atlántico Norte actúa como una cinta transportadora natural.",
+        time_title: "Línea de Tiempo", time_1: "Ascenso Olmeca", time_2: "Auge / Expansión", time_3: "Mali / Abubakari II", time_4: "Colón",
+        map_ctx_0: "<strong>1200 AEC: La Cinta.</strong><br>El Giro del Atlántico Norte fluye naturalmente de África Occidental a las Américas, haciendo plausible el contacto antiguo.",
+        map_ctx_1: "<strong>400 AEC: Influencia.</strong><br>La civilización olmeca estaba bien establecida. Las corrientes facilitaban el viaje de ida.",
+        map_ctx_2: "<strong>1311 EC: El Viaje Mandingo.</strong><br>Relatos históricos citan a Mansa Abubakari II de Mali liderando una expedición. La corriente de Canarias alimenta la corriente ecuatorial hacia Brasil.",
+        map_ctx_3: "<strong>1492 EC: El 'Descubrimiento'.</strong><br>Colón utilizó los vientos alisios. Sus viajes fueron llegadas tardías en una autopista que la naturaleza construyó hace millones de años.",
+        slide_deck_title: "Mini Presentación", slide_deck_desc: "Úselo como base para un taller V2G más largo.",
+        s1_title: "Diapositiva 1 — Quién fue Ivan Van Sertima", s1_p: "Erudito guyanés conocido por desafiar las narrativas históricas eurocéntricas.", s1_b1: "Enfoque: evidencia, método e historia creíble.", s1_b2: "Impacto: reformuló las preguntas permitidas.",
+        s2_title: "Diapositiva 2 — They Came Before Columbus", s2_p: "Argumenta que la presencia africana precedió a la llegada europea.", s2_b1: "Evidencia: iconografía, corrientes, botánica.", s2_b2: "Matiz: contacto ≠ colonización.",
+        s3_title: "Diapositiva 3 — Descubrimiento vs Revelación", s3_p: "'Descubrimiento' es lenguaje político para 'reconocimiento europeo'.", s3_b1: "El lenguaje forma la memoria y la política.", s3_b2: "Enseñar: el marco puede borrar civilizaciones.",
+        s4_title: "Diapositiva 4 — Legado y Archivos", s4_p: "Los archivos intelectuales están poco preservados.", s4_b1: "Acción: digitalizar notas, citar fuentes.", s4_b2: "Práctica V2G: convertir investigación en guías públicas.",
+        curric_title: "El Currículo Van Sertima", curric_desc: "Entender las raíces, la biblioteca y la metodología.",
+        lineage_title: "I. El Linaje Intelectual", diop_desc: "Físico senegalés. Van Sertima continuó su trabajo sobre Egipto como civilización africana.", jackson_desc: "Autor de Introducción a las Civilizaciones Africanas. Un mentor riguroso.", carew_desc: "Erudito guyanés. Influyó en las visiones sobre el Caribe y perspectivas indígenas.",
+        lib_title: "II. La Biblioteca Esencial", book1_t: "Blacks in Science", book1_d: "Derriba el mito de que África no contribuyó a la tecnología.", book2_t: "Golden Age of the Moor", book2_d: "Corrige el blanqueo del período morisco en Europa.", book3_t: "Egypt Revisited", book3_d: "Desafía la categorización 'caucasoide' del Antiguo Egipto.", book4_t: "Early America Revisited", book4_d: "Seguimiento abordando críticas y nuevos hallazgos.",
+        teach_title: "III. Enseñanzas Centrales", teach_1: "Método Rompecabezas: Consultar botánicos, oceanógrafos, lingüistas.", teach_2: "Difusión vs Invención: El contacto estimula ideas, no las reemplaza.", teach_3: "El Silencio no es Prueba: La ausencia de registros europeos no es ausencia de eventos.",
+        civic_title: "IV. El Desafío Cívico", civic_desc: "Aplicar la mentalidad de 'La Escuela Que Nunca Cierra'.", prot_a_t: "PROTOCOLO A: LA AUDITORÍA", prot_a_d: "Revise su biblioteca. ¿Están sus libros? Si no, pídalos.", prot_b_t: "PROTOCOLO B: LA MESA", prot_b_d: "Enseñe un dato del Mapa a un familiar.",
+        quote: "\"La escuela que nunca cierra es la mente que nunca deja de preguntar. No estudiamos historia para memorizar fechas; estudiamos para recordar nuestra capacidad.\"",
+        legal: "<strong>Descargo Legal:</strong> Solo investigación. No es consejo legal. Haga su propia diligencia. Los creadores no asumen responsabilidad."
+      },
+      fr: {
+        label: "🌐 FR",
+        nav_about: "À propos", nav_work: "Œuvre Clé", nav_map: "Carte & Chrono", nav_slides: "Diapositives", nav_study: "Pack d'Étude",
+        hero_kicker: "Ivan Van Sertima • Redéfinir l'Histoire",
+        hero_title: "Rouvrir le dossier historique — avec discipline, preuves et un refus d'accepter le « silence ».",
+        hero_desc: "Cette page présente Ivan Van Sertima (1935–2009), connu pour 'They Came Before Columbus', et sa mission : défier les hypothèses eurocentriques sur la navigation africaine.",
+        btn_study: "Voir le Pack", btn_map: "Voir la Carte", btn_slides: "Ouvrir Slides",
+        badge_1: "Contact Précolombien", badge_2: "Découverte vs Révélation", badge_3: "Preuves et Contrôle", badge_4: "Héritage Rutgers", badge_5: "Archives",
+        art_title: "Design de Connaissance Mélanine", art_desc: "L'érudition afro-diasporique rencontre les outils modernes pour l'éducation civique V2G/GVI.",
+        about_title: "À propos de cette ressource", about_desc: "Une page d'apprentissage V2G conçue pour la clarté : les arguments de Van Sertima et l'importance de son héritage.",
+        about_badge1: "Éducatif • Pas d'avis juridique", about_badge2: "Apprentissage guidé",
+        who_title: "Qui il était", who_desc: "Un érudit guyanais dont le travail a défié l'autorité historique eurocentrique.",
+        what_title: "Ce qu'il a contesté", what_desc: "Pas la date de 1492, mais le cadre de la « découverte » et l'hypothèse de l'incapacité africaine.",
+        why_title: "Pourquoi c'est pertinent", why_desc: "Son travail montre comment les institutions définissent les preuves et comment l'érudition rencontre la résistance.",
+        disclaimer_title: "Avis de non-responsabilité", disclaimer_desc: "À des fins éducatives. Les lecteurs sont encouragés à consulter les sources primaires.",
+        work_title: "Œuvres Clés et Questions", work_desc: "Utilisez ceci comme lentille de recherche pour NotebookLM ou cercles d'étude.",
+        book_title: "They Came Before Columbus", book_desc: "Argumente en faveur d'un contact africain avec les Amériques avant Colomb.",
+        disc_title: "Découverte vs Révélation", disc_desc: "Leçon civique : « découverte » peut signifier « reconnu par l'Europe », pas « première présence ».",
+        rutgers_title: "Rutgers et le Journal", rutgers_desc: "Son empreinte institutionnelle comprend l'édition pour la civilisation africaine.",
+        archive_title: "Vulnérabilité des Archives", archive_desc: "Une préoccupation récurrente est la perte de documents de recherche. Nous devons numériser.",
+        map_title: "Géographie et Temps", map_desc: "Van Sertima a soutenu que l'Atlantique est un système circulatoire. Le Gyre agit comme un tapis roulant.",
+        time_title: "Chronologie", time_1: "Essor Olmèque", time_2: "Apogée", time_3: "Mali / Abubakari II", time_4: "Colomb",
+        map_ctx_0: "<strong>1200 AEC: Le Tapis Roulant.</strong><br>Le Gyre de l'Atlantique Nord coule naturellement de l'Afrique de l'Ouest vers les Amériques.",
+        map_ctx_1: "<strong>400 AEC: Influence.</strong><br>La civilisation olmèque était bien établie. Les courants facilitaient le voyage aller.",
+        map_ctx_2: "<strong>1311 EC: Le Voyage Mandingue.</strong><br>Des récits citent Mansa Abubakari II menant une expédition. Le courant des Canaries mène au Brésil.",
+        map_ctx_3: "<strong>1492 EC: La 'Découverte'.</strong><br>Colomb a utilisé les alizés. Ses voyages étaient des arrivées tardives sur une autoroute naturelle.",
+        slide_deck_title: "Mini Présentation", slide_deck_desc: "Utilisez ceci comme base pour un atelier V2G.",
+        s1_title: "Slide 1 — Qui était Ivan Van Sertima", s1_p: "Érudit guyanais connu pour avoir défié les récits eurocentriques.", s1_b1: "Focus : preuves, méthode.", s1_b2: "Impact : reformulé les questions permises.",
+        s2_title: "Slide 2 — They Came Before Columbus", s2_p: "La présence africaine a précédé l'arrivée européenne.", s2_b1: "Preuves : iconographie, courants, botanique.", s2_b2: "Nuance : contact ≠ colonisation.",
+        s3_title: "Slide 3 — Découverte vs Révélation", s3_p: "« Découverte » est un langage politique.", s3_b1: "Le langage façonne la mémoire.", s3_b2: "Enseigner : le cadre peut effacer des civilisations.",
+        s4_title: "Slide 4 — Héritage et Archives", s4_p: "Les archives intellectuelles sont peu préservées.", s4_b1: "Action : numériser, citer.", s4_b2: "Pratique V2G : transformer la recherche en guides.",
+        curric_title: "Le Curriculum Van Sertima", curric_desc: "Comprendre les racines, la bibliothèque et la méthodologie.",
+        lineage_title: "I. Le Lignage Intellectuel", diop_desc: "Physicien sénégalais. Van Sertima a continué son travail sur l'Égypte.", jackson_desc: "Auteur et mentor rigoureux.", carew_desc: "Érudit guyanais. A influencé les vues sur les Caraïbes.",
+        lib_title: "II. La Bibliothèque Essentielle", book1_t: "Blacks in Science", book1_d: "Démolit le mythe selon lequel l'Afrique n'a rien contribué à la technologie.", book2_t: "Golden Age of the Moor", book2_d: "Corrige le blanchiment de la période maure.", book3_t: "Egypt Revisited", book3_d: "Défie la catégorisation 'caucasoïde' de l'Égypte antique.", book4_t: "Early America Revisited", book4_d: "Suivi abordant les critiques.",
+        teach_title: "III. Enseignements Fondamentaux", teach_1: "Méthode Puzzle : Consulter botanistes, océanographes.", teach_2: "Diffusion vs Invention : Le contact stimule les idées.", teach_3: "Le Silence n'est pas Preuve : L'absence de dossiers européens n'est pas l'absence d'événements.",
+        civic_title: "IV. Le Défi Civique", civic_desc: "Appliquer l'esprit de « L'École Qui Ne Ferme Jamais ».", prot_a_t: "PROTOCOLE A : L'AUDIT", prot_a_d: "Vérifiez votre bibliothèque. Ses livres y sont-ils ?", prot_b_t: "PROTOCOLE B : LA TABLE", prot_b_d: "Enseignez un fait de la Carte à un proche.",
+        quote: "\"L'école qui ne ferme jamais est l'esprit qui ne cesse de demander. Nous étudions pour nous souvenir de notre capacité.\"",
+        legal: "<strong>Avis légal :</strong> Recherche uniquement. Pas de conseil juridique. Faites vos propres vérifications."
+      },
+      ar: {
+        label: "🌐 AR",
+        nav_about: "حول", nav_work: "العمل الرئيسي", nav_map: "الخريطة", nav_slides: "الشرائح", nav_study: "الدراسة",
+        hero_kicker: "إيفان فان سيرتيما • إعادة تعريف التاريخ",
+        hero_title: "إعادة فتح السجل التاريخي — بالأدلة ورفض 'الصمت'.",
+        hero_desc: "تقدم هذه الصفحة إيفان فان سيرتيما، المعروف بكتابه 'جاؤوا قبل كولومبوس'، ورسالته لتحدي الافتراضات حول الملاحة الأفريقية.",
+        btn_study: "حزمة الدراسة", btn_map: "عرض الخريطة", btn_slides: "فتح الشرائح",
+        badge_1: "الاتصال قبل كولومبوس", badge_2: "الاكتشاف مقابل الإفصاح", badge_3: "الأدلة", badge_4: "إرث روتجرز", badge_5: "الأرشيف",
+        art_title: "تصميم المعرفة", art_desc: "منحة دراسية أفريقية تلتقي بأدوات التعلم الحديثة.",
+        about_title: "حول هذا المورد", about_desc: "صفحة تعليمية من V2G مصممة للوضوح: ماذا جادل فان سيرتيما ولماذا يهم.",
+        about_badge1: "تعليمي • ليس نصيحة قانونية", about_badge2: "تعلم موجه",
+        who_title: "من هو", who_desc: "باحث غياني تحدى السلطة التاريخية الأوروبية.",
+        what_title: "ما تحدى", what_desc: "ليس التاريخ 1492، بل إطار 'الاكتشاف' وافتراض العجز الأفريقي.",
+        why_title: "لماذا هو مهم", why_desc: "يظهر عمله كيف تحدد المؤسسات الأدلة وكيف تواجه المنح الدراسية المقاومة.",
+        disclaimer_title: "إخلاء مسؤولية", disclaimer_desc: "للأغراض التعليمية. يتم تشجيع القراء على استشارة المصادر الأولية.",
+        work_title: "العمل الرئيسي", work_desc: "استخدم هذا كعدسة بحث.",
+        book_title: "جاؤوا قبل كولومبوس", book_desc: "يجادل بالاتصال الأفريقي بالأمريكتين قبل كولومبوس.",
+        disc_title: "الاكتشاف مقابل الإفصاح", disc_desc: "درس مدني: 'الاكتشاف' قد يعني 'الاعتراف الأوروبي الأول'.",
+        rutgers_title: "روتجرز والمجلة", rutgers_desc: "يشمل بناء منصات لحضارة أفريقيا.",
+        archive_title: "ضعف الأرشيف", archive_desc: "مصدر قلق متكرر هو فقدان مواد البحث. يجب أن نقوم بالرقمنة.",
+        map_title: "الجغرافيا والزمن", map_desc: "جادل فان سيرتيما بأن المحيط الأطلسي هو نظام دوري.",
+        time_title: "الجدول الزمني", time_1: "ظهور أولمك", time_2: "الذروة", time_3: "مالي / أبوبكاري", time_4: "كولومبوس",
+        map_ctx_0: "<strong>1200 قبل الميلاد: الحزام الناقل.</strong><br>تيارات المحيط الأطلسي تتدفق بشكل طبيعي من غرب أفريقيا إلى الأمريكتين.",
+        map_ctx_1: "<strong>400 قبل الميلاد: التأثير.</strong><br>كانت حضارة الأولمك راسخة. التيارات سهلت السفر.",
+        map_ctx_2: "<strong>1311 ميلادي: رحلة الماندينغو.</strong><br>تذكر الروايات مانسا أبوبكاري الثاني يقود رحلة استكشافية.",
+        map_ctx_3: "<strong>1492 ميلادي: 'الاكتشاف'.</strong><br>استخدم كولومبوس الرياح التجارية. كانت رحلاته وصولاً متأخراً.",
+        slide_deck_title: "شرائح العرض", slide_deck_desc: "استخدم هذا كأساس لورشة عمل.",
+        s1_title: "الشريحة 1 — من هو إيفان فان سيرتيما", s1_p: "باحث غياني تحدى الروايات التاريخية.", s1_b1: "التركيز: الأدلة والمنهج.", s1_b2: "التأثير: إعادة تشكيل الأسئلة.",
+        s2_title: "الشريحة 2 — جاؤوا قبل كولومبوس", s2_p: "الوجود الأفريقي سبق الوصول الأوروبي.", s2_b1: "الأدلة: الأيقونات، التيارات.", s2_b2: "الفارق: الاتصال لا يعني الاستعمار.",
+        s3_title: "الشريحة 3 — الاكتشاف مقابل الإفصاح", s3_p: "'الاكتشاف' لغة سياسية.", s3_b1: "اللغة تشكل الذاكرة.", s3_b2: "التعليم: التأطير يمكن أن يمحو الحضارات.",
+        s4_title: "الشريحة 4 — الإرث والأرشيف", s4_p: "الأرشيف الفكري غير محفوظ جيداً.", s4_b1: "الإجراء: رقمنة الملاحظات.", s4_b2: "الممارسة: تحويل البحث إلى أدلة.",
+        curric_title: "منهج فان سيرتيما", curric_desc: "افهم الجذور والمكتبة والمنهجية.",
+        lineage_title: "I. النسب الفكري", diop_desc: "فيزيائي سنغالي. واصل فان سيرتيما عمله.", jackson_desc: "مؤلف ومرشد.", carew_desc: "باحث غياني.",
+        lib_title: "II. المكتبة الأساسية", book1_t: "السود في العلوم", book1_d: "يهدم خرافة أن أفريقيا لم تساهم في التكنولوجيا.", book2_t: "العصر الذهبي للمور", book2_d: "يصحح تبييض الفترة المغاربية.", book3_t: "مصر مراجعة", book3_d: "يتحدى التصنيف 'القوقازي' لمصر القديمة.", book4_t: "أمريكا المبكرة مراجعة", book4_d: "متابعة للرد على النقاد.",
+        teach_title: "III. التعاليم الأساسية", teach_1: "طريقة الأحجية: استشر علماء النبات والمحيطات.", teach_2: "الانتشار مقابل الاختراع: الاتصال يحفز الأفكار.", teach_3: "الصمت ليس دليلاً: غياب السجلات الأوروبية ليس غياباً للأحداث.",
+        civic_title: "IV. التحدي المدني", civic_desc: "تطبيق عقلية 'المدرسة التي لا تغلق أبداً'.", prot_a_t: "البروتوكول أ: التدقيق", prot_a_d: "تحقق من مكتبتك. هل كتبه موجودة؟", prot_b_t: "البروتوكول ب: العشاء", prot_b_d: "علم حقيقة واحدة من الخريطة لعائلتك.",
+        quote: "\"المدرسة التي لا تغلق أبداً هي العقل الذي لا يتوقف عن السؤال.\"",
+        legal: "<strong>إخلاء مسؤولية:</strong> للبحث فقط. ليس نصيحة قانونية."
+      },
+      yo: {
+        label: "🌐 YO",
+        nav_about: "Nipa", nav_work: "Iṣẹ Pataki", nav_map: "Maapu", nav_slides: "Silaidi", nav_study: "Iwe Ikẹkọ",
+        hero_kicker: "Ivan Van Sertima • Atunṣe Itan",
+        hero_title: "Ṣiṣii akọsilẹ itan pada — pẹlu ibawi ati ẹri.",
+        hero_desc: "Oju-iwe yii ṣafihan Ivan Van Sertima ati iṣẹ rẹ lati koju awọn ero nipa irin-ajo Afirika.",
+        btn_study: "Wọle Iwe Ikẹkọ", btn_map: "Wo Maapu", btn_slides: "Wo Silaidi",
+        badge_1: "Olubasọrọ Pre-Columbian", badge_2: "Iwari vs Ifihan", badge_3: "Ẹri", badge_4: "Ogún Rutgers", badge_5: "Ile-ipamọ",
+        art_title: "Apẹrẹ Imọ", art_desc: "Ẹkọ Afirika pade awọn irinṣẹ ode oni.",
+        about_title: "Nipa orisun yii", about_desc: "Oju-iwe ẹkọ V2G fun mimọ: kini Van Sertima sọ ati idi ti o fi ṣe pataki.",
+        about_badge1: "Ẹkọ • Kii ṣe imọran ofin", about_badge2: "Kọ ẹkọ",
+        who_title: "Tani on", who_desc: "Omowe Guyanese ti o koju aṣẹ itan Yuroopu.",
+        what_title: "Kini o koju", what_desc: "Kii ṣe ọjọ 1492, ṣugbọn ero ti 'iwariri'.",
+        why_title: "Idi ti o ṣe pataki", why_desc: "Iṣẹ rẹ fihan bi awọn ile-iṣẹ ṣe n ṣalaye ẹri.",
+        disclaimer_title: "AlAIgBA", disclaimer_desc: "Fun awọn idi ẹkọ. Kan si awọn orisun akọkọ.",
+        work_title: "Iṣẹ Pataki", work_desc: "Lo eyi fun iwadii.",
+        book_title: "They Came Before Columbus", book_desc: "Jiyan fun olubasọrọ Afirika pẹlu Amẹrika ṣaaju Columbus.",
+        disc_title: "Iwari vs Ifihan", disc_desc: "Ẹkọ: 'Iwari' le tumọ si 'idanimọ Yuroopu'.",
+        rutgers_title: "Rutgers ati Iwe Iroyin", rutgers_desc: "Pẹlu ṣiṣe awọn iru ẹrọ fun ọlaju Afirika.",
+        archive_title: "Ile-ipamọ", archive_desc: "Ipadanu awọn ohun elo iwadii jẹ iṣoro. A gbọdọ tọju wọn.",
+        map_title: "Ilẹ & Aago", map_desc: "Van Sertima jiyan pe Atlantic jẹ eto gbigbe.",
+        time_title: "Aago", time_1: "Olmec Dide", time_2: "Itankale", time_3: "Mali / Abubakari", time_4: "Columbus",
+        map_ctx_0: "<strong>1200 BCE: Igbanu Gbigbe.</strong><br>Awọn ṣiṣan n ṣan lati Iwọ-oorun Afirika si Amẹrika.",
+        map_ctx_1: "<strong>400 BCE: Ipa.</strong><br>Ọlaju Olmec ti fi idi mulẹ. Awọn ṣiṣan ṣe iranlọwọ irin-ajo.",
+        map_ctx_2: "<strong>1311 CE: Irin-ajo Mandingo.</strong><br>Mansa Abubakari II ṣe itọsọna irin-ajo kan.",
+        map_ctx_3: "<strong>1492 CE: 'Iwari'.</strong><br>Columbus lo awọn afẹfẹ iṣowo. O de pẹ.",
+        slide_deck_title: "Silaidi Dekini", slide_deck_desc: "Lo eyi fun idanileko V2G.",
+        s1_title: "Silaidi 1 — Tani Ivan Van Sertima", s1_p: "Omowe ti a mọ fun nija awọn itan Yuroopu.", s1_b1: "Idojukọ: ẹri ati ọna.", s1_b2: "Ipa: awọn ibeere ti a tunṣe.",
+        s2_title: "Silaidi 2 — They Came Before Columbus", s2_p: "Iwaju Afirika ṣaaju wiwa Yuroopu.", s2_b1: "Ẹri: awọn ṣiṣan, eweko.", s2_b2: "Olubasọrọ kii ṣe imunisin.",
+        s3_title: "Silaidi 3 — Iwari vs Ifihan", s3_p: "'Iwari' jẹ ede iṣelu.", s3_b1: "Ede ṣe apẹrẹ iranti.", s3_b2: "Itumọ le nu awọn ọlaju rẹ.",
+        s4_title: "Silaidi 4 — Ogún", s4_p: "Awọn ile-ipamọ ko ni itọju daradara.", s4_b1: "Iṣe: ṣe digitize awọn akọsilẹ.", s4_b2: "Iṣe V2G: yi iwadi pada si ẹkọ.",
+        curric_title: "Eto Ẹkọ", curric_desc: "Oye awọn gbongbo ati ile-ikawe.",
+        lineage_title: "I. Awọn Olukọ", diop_desc: "Onimọ-jinlẹ Senegalese. Van Sertima tẹsiwaju iṣẹ rẹ.", jackson_desc: "Onkọwe ati olutọju.", carew_desc: "Omowe Guyanese.",
+        lib_title: "II. Ile-ikawe Pataki", book1_t: "Awọn alawodudu ni Imọ", book1_d: "Fihan ilowosi Afirika si imọ-ẹrọ.", book2_t: "Golden Age of the Moor", book2_d: "Ṣe atunṣe itan Moor ni Yuroopu.", book3_t: "Egypt Revisited", book3_d: "Koju isọri ti Egipti atijọ.", book4_t: "Early America Revisited", book4_d: "Tẹle soke lori awọn alariwisi.",
+        teach_title: "III. Awọn ẹkọ", teach_1: "Ọna Jig-Saw: Kan si awọn onimọ-jinlẹ miiran.", teach_2: "Diffusion vs Invention: Olubasọrọ nmu awọn imọran.", teach_3: "Idakẹjẹ kii ṣe Ẹri: Aisi awọn igbasilẹ kii ṣe isansa ti awọn iṣẹlẹ.",
+        civic_title: "IV. Ipenija Ilu", civic_desc: "Lo 'Ile-iwe Ti Ko Paa' ni igbesi aye.", prot_a_t: "PROTOCOL A: Ayẹwo", prot_a_d: "Ṣayẹwo ile-ikawe rẹ. Ṣe awọn iwe rẹ wa nibẹ?", prot_b_t: "PROTOCOL B: Ounjẹ", prot_b_d: "Kọ ẹkọ otitọ kan lati Maapu si ẹbi.",
+        quote: "\"Ile-iwe ti ko tilekun ni ọkan ti ko dawọ bibeere.\"",
+        legal: "<strong>AlAIgBA Ofin:</strong> Iwadi nikan. Kii ṣe imọran ofin."
+      },
+      ha: {
+        label: "🌐 HA",
+        nav_about: "Game da", nav_work: "Muhimmin Aiki", nav_map: "Taswira", nav_slides: "Silaidi", nav_study: "Kunshin Nazari",
+        hero_kicker: "Ivan Van Sertima • Sake Fasalin Tarihi",
+        hero_title: "Sake buɗe rikodin tarihi — tare da horo da shaida.",
+        hero_desc: "Wannan shafin yana gabatar da Ivan Van Sertima da manufarsa ta ƙalubalantar ra'ayoyin kewayawar Afirka.",
+        btn_study: "Shiga Nazari", btn_map: "Duba Taswira", btn_slides: "Buɗe Silaidi",
+        badge_1: "Saduwa Kafin Columbus", badge_2: "Gano vs Bayyanawa", badge_3: "Shaida", badge_4: "Gadon Rutgers", badge_5: "Taskar Tarihi",
+        art_title: "Zane Ilimi", art_desc: "Ilimin Afirka ya haɗu da kayan aikin zamani.",
+        about_title: "Game da wannan", about_desc: "Shafin ilmantarwa na V2G don bayyanawa: abin da Van Sertima ya yi jayayya.",
+        about_badge1: "Ilimi • Ba shawarar doka ba", about_badge2: "Koyo mai jagora",
+        who_title: "Wanene shi", who_desc: "Malamin Guyana wanda ya kalubalanci ikon tarihin Turai.",
+        what_title: "Abin da ya kalubalanci", what_desc: "Ba ranar 1492 ba, amma tsarin 'gano'.",
+        why_title: "Me yasa yake da mahimmanci", why_desc: "Aikinsa yana nuna yadda cibiyoyi ke ayyana shaida.",
+        disclaimer_title: "Bayanin", disclaimer_desc: "Don dalilai na ilimi. Tuntuɓi tushen farko.",
+        work_title: "Muhimmin Aiki", work_desc: "Yi amfani da wannan don bincike.",
+        book_title: "They Came Before Columbus", book_desc: "Yana jayayya don hulɗar Afirka da Amurka kafin Columbus.",
+        disc_title: "Gano vs Bayyanawa", disc_desc: "Darasi: 'Gano' na iya nufin 'amincewar Turai'.",
+        rutgers_title: "Rutgers da Jarida", rutgers_desc: "Ya haɗa da gina dandamali don wayewar Afirka.",
+        archive_title: "Taskar Tarihi", archive_desc: "Asarar kayan bincike matsala ce. Dole ne mu adana su.",
+        map_title: "Yanayi da Lokaci", map_desc: "Van Sertima ya yi jayayya cewa Atlantic tsarin kewayawa ne.",
+        time_title: "Lokaci", time_1: "Olmec", time_2: "Kololuwa", time_3: "Mali / Abubakari", time_4: "Columbus",
+        map_ctx_0: "<strong>1200 BCE: Belin Isarwa.</strong><br>Ruwan Atlantic yana gudana daga Yammacin Afirka zuwa Amurka.",
+        map_ctx_1: "<strong>400 BCE: Tasiri.</strong><br>Wayewar Olmec ta kafu. Ruwan ya sauƙaƙe tafiya.",
+        map_ctx_2: "<strong>1311 CE: Tafiyar Mandingo.</strong><br>Mansa Abubakari II ya jagoranci balaguro.",
+        map_ctx_3: "<strong>1492 CE: 'Gano'.</strong><br>Columbus ya yi amfani da iska. Tafiyarsa ta makara.",
+        slide_deck_title: "Silaidi", slide_deck_desc: "Yi amfani da wannan don taron V2G.",
+        s1_title: "Silaidi 1 — Wanene Ivan Van Sertima", s1_p: "Malami wanda aka sani da kalubalantar tarihin Turai.", s1_b1: "Mayar da hankali: shaida da hanya.", s1_b2: "Tasiri: sake fasalin tambayoyi.",
+        s2_title: "Silaidi 2 — They Came Before Columbus", s2_p: "Kasancewar Afirka ya riga zuwan Turai.", s2_b1: "Shaida: gumaka, ruwa.", s2_b2: "Bambanci: saduwa ba mulkin mallaka ba.",
+        s3_title: "Silaidi 3 — Gano vs Bayyanawa", s3_p: "'Gano' yare ne na siyasa.", s3_b1: "Harshe yana tsara ƙwaƙwalwar ajiya.", s3_b2: "Koyarwa: tsari na iya share wayewa.",
+        s4_title: "Silaidi 4 — Gado da Taskar Tarihi", s4_p: "Ba a adana bayanan ilimi sosai.", s4_b1: "Aiki: adana bayanai.", s4_b2: "Aikin V2G: juya bincike zuwa ilimi.",
+        curric_title: "Manhajin", curric_desc: "Fahimtar tushen da ɗakin karatu.",
+        lineage_title: "I. Malamai", diop_desc: "Masanin kimiyyar Senegal. Van Sertima ya ci gaba da aikinsa.", jackson_desc: "Marubuci da jagora.", carew_desc: "Malamin Guyana.",
+        lib_title: "II. Muhimmin Laburare", book1_t: "Baƙaƙe a Kimiyya", book1_d: "Ya rushe tatsuniyar cewa Afirka ba ta ba da gudummawa ba.", book2_t: "Zamanin Moor", book2_d: "Yana gyara tarihin Moor a Turai.", book3_t: "Masar ta sake dubawa", book3_d: "Yana ƙalubalantar rarrabuwar Masar ta dā.", book4_t: "Amurka ta Farko", book4_d: "Biyo bayan masu suka.",
+        teach_title: "III. Koyarwa", teach_1: "Hanyar Jig-Saw: Tuntuɓi masana daban-daban.", teach_2: "Yada vs Ƙirƙira: Saduwa tana haifar da ra'ayoyi.", teach_3: "Shiru ba Shaida ba: Rashin bayanan Turai ba rashin faruwar lamari bane.",
+        civic_title: "IV. Kalubalen Jama'a", civic_desc: "Yi amfani da tunanin 'Makarantar da Bata Rufe'.", prot_a_t: "AIKI A: Dubawa", prot_a_d: "Duba ɗakin karatu. Shin littafansa suna nan?", prot_b_t: "AIKI B: Tebur", prot_b_d: "Koyar da gaskiya ɗaya daga Taswira ga dangi.",
+        quote: "\"Makarantar da ba ta rufewa ita ce hankalin da ba ya daina tambaya.\"",
+        legal: "<strong>Bayanin Doka:</strong> Bincike kawai. Ba shawarar doka ba."
+      }
+    };
+
+    function setLang(lang) {
+      currentLang = lang;
+      const data = translations[lang];
+      if (!data) return;
+
+      // Handle RTL for Arabic
+      if (lang === 'ar') {
+        document.body.classList.add('rtl');
+      } else {
+        document.body.classList.remove('rtl');
+      }
+
+      // Update Label
+      document.getElementById('currentLangLabel').textContent = data.label;
+
+      // Update DOM elements by data-key
+      document.querySelectorAll('[data-key]').forEach(el => {
+        const key = el.getAttribute('data-key');
+        if (data[key]) {
+          el.innerHTML = data[key]; // Use innerHTML to support <strong> tags inside data strings
+        }
+      });
+      
+      // Reset active map point to update context text for current language
+      const activePoint = document.querySelector('.t-point.active');
+      if(activePoint) {
+        // extract index from ID "tp-X"
+        const idx = parseInt(activePoint.id.split('-')[1]);
+        updateMap(idx);
+      }
+    }
+
+    function updateMap(index){
+      // Update Timeline Dots
+      document.querySelectorAll('.t-point').forEach((el, i) => {
+        if(i === index) el.classList.add('active');
+        else el.classList.remove('active');
+      });
+
+      // Update Map Layers
+      document.querySelectorAll('.map-layer').forEach(layer => {
+        layer.classList.remove('active');
+      });
+      const targetLayer = document.getElementById(mapData[index].id);
+      if(targetLayer) targetLayer.classList.add('active');
+
+      // Update Context Text (Localized)
+      const box = document.getElementById('mapContext');
+      box.style.opacity = '0';
+      
+      // Get translated text key
+      const key = 'map_ctx_' + index;
+      const text = translations[currentLang][key] || translations['en'][key];
+
+      setTimeout(() => {
+        box.innerHTML = text;
+        box.style.opacity = '1';
+      }, 300);
+    }
+
+
+    // SLIDE DECK
+    (function(){
+      const track = document.getElementById('slidesTrack');
+      const prevBtn = document.getElementById('prevBtn');
+      const nextBtn = document.getElementById('nextBtn');
+      const counter = document.getElementById('slideCounter');
+      const dotsWrap = document.getElementById('dots');
+
+      if(!track) return;
+
+      const slides = Array.from(track.children);
+      const total = slides.length;
+      let idx = 0;
+
+      function renderDots(){
+        dotsWrap.innerHTML = '';
+        slides.forEach((_, i) => {
+          const b = document.createElement('button');
+          b.className = 'dotbtn';
+          b.type = 'button';
+          b.setAttribute('aria-label', 'Go to slide ' + (i+1));
+          b.setAttribute('aria-current', i === idx ? 'true' : 'false');
+          b.addEventListener('click', () => goTo(i));
+          dotsWrap.appendChild(b);
+        });
+      }
+
+      function goTo(i){
+        idx = Math.max(0, Math.min(total - 1, i));
+        track.style.transform = `translateX(-${idx * 100}%)`;
+        counter.textContent = `${idx + 1} / ${total}`;
+        Array.from(dotsWrap.children).forEach((d, di) => {
+          d.setAttribute('aria-current', di === idx ? 'true' : 'false');
+        });
+      }
+
+      prevBtn.addEventListener('click', () => goTo(idx - 1));
+      nextBtn.addEventListener('click', () => goTo(idx + 1));
+
+      document.addEventListener('keydown', (e) => {
+        if(e.key === 'ArrowLeft') goTo(idx - 1);
+        if(e.key === 'ArrowRight') goTo(idx + 1);
+      });
+
+      renderDots();
+      goTo(0);
+    })();
+  </script>
+</body>
+</html>
